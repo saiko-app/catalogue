@@ -6,15 +6,13 @@ The catalogue keeps sources, review states and gaps alongside the information. P
 
 ## Releases
 
-**The first release is being prepared. No data files are available yet.**
+[Browse releases](https://github.com/saiko-app/catalogue/releases) or read the [release index](releases/README.md) for assets, provenance and corrections. The first release, [`catalogue-1`](https://github.com/saiko-app/catalogue/releases/tag/catalogue-1), was published on 28 November 2026.
 
-Approved releases will appear under [Releases](https://github.com/saiko-app/catalogue/releases), with versioned data files, source credit, licences and change notes. Signed app updates use `manifest.json`, `manifest.sig` and `catalogue.sqlite`. See the [update format](spec/update-v1.md) and [database schema](spec/catalogue-schema-v1.md).
-
-The first release waits for the update code and signing setup. The app's update format currently covers one primary database; separately licensed companion files keep their own packaging and are not silently merged into it.
+Saiko 3 updates the primary SQLite catalogue using `manifest.json` and `catalogue.sqlite`. The update is unsigned and uses GitHub over HTTPS. Separately licensed TripSit files are distributed alongside those update assets. See the [update format](spec/update-v1.md) and [database schema](spec/catalogue-schema-v1.md).
 
 ## Sources
 
-Releases are planned to include PsychonautWiki reference data, **TripSit drug and combination data**, and other available sources under their applicable terms. We aim to share as much data as those terms allow. The [source registry](sources.json) distinguishes planned sources from excluded material; each release will list exactly what it contains.
+The first release contains structured PsychonautWiki reference data in the primary database and separately licensed **TripSit drug and combination data**. The [source registry](sources.json) tracks candidate and excluded sources. Use the source and attribution files attached to each release for its actual contents and terms.
 
 TripSit data is credited to [TripSit](https://combo.tripsit.me/), with a backlink wherever it is shown. It is provided under [TripSit's non-commercial terms](https://wiki.tripsit.me/wiki/Drug_combinations#Use_.26_Attribution). This information is only a quick overview and reference. Do your own research before making a decision.
 
@@ -24,7 +22,7 @@ PsychonautWiki's structured API data uses CC BY 4.0; its wiki draft data uses CC
 
 Every claim retains its source and review state. Versions, changes and applicability are recorded, and unknown information stays unknown. Sources that copy one another do not count as independent confirmation.
 
-Some values are unreviewed, disputed or withdrawn. A signed release identifies the bytes Saiko published; it does not prove that a claim is correct or applies to an individual. Missing information does not establish safety. The catalogue is a reference, not personalised medical advice or an assurance of safe use.
+Some values are unreviewed, disputed or withdrawn. The update checks that the database matches the manifest. Scientific review and applicability are assessed separately. Missing information does not establish safety. The catalogue is a reference, not personalised medical advice or an assurance of safe use.
 
 ## Reuse
 

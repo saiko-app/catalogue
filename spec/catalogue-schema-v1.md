@@ -1,6 +1,6 @@
 # Catalogue SQLite schema, v1
 
-The release database format is `saiko.catalogue`, schema 1. This document describes reference data only. There are no personal journal tables. No database release is included in this repository yet.
+The release database format is `saiko.catalogue`, schema 1. This document describes reference data only. There are no personal journal tables. Database files are available as [release assets](../releases/README.md).
 
 ## Tables
 
@@ -64,7 +64,7 @@ CREATE INDEX claim_scope ON claim (substance_id, route, kind);
 
 ## Content verification
 
-The signed update manifest's `sha256` hashes the **whole SQLite file**. `meta.content_sha256` hashes a deterministic representation of stored rows, excluding the hash's own metadata row. Both checks are required; they are different hashes.
+The update manifest's `sha256` hashes the **whole SQLite file**. `meta.content_sha256` hashes a deterministic representation of stored rows, excluding the hash's own metadata row. Both checks are required; they are different hashes.
 
 Canonical traversal is:
 
@@ -85,4 +85,4 @@ The primary catalogue and separately licensed companions are distinct artifacts.
 
 Companion metadata, source IDs, claims and identity names must pass composition checks, and every historical baseline ID must continue to resolve under the app's approved continuity contract. A new database needs the private authoring pipeline's complete bundle validation before distribution. A public checksum or schema check cannot replace it.
 
-The [v1 signed update](update-v1.md) replaces one primary file. It does not specify independent download/activation of TripSit, draft or identity companions. Each actual release must state its supported component composition and licence boundaries.
+The [v1 catalogue update](update-v1.md) replaces one primary file. It does not specify independent download/activation of TripSit, draft or identity companions. Each actual release must state its supported component composition and licence boundaries.
