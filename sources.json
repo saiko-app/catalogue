@@ -1,7 +1,7 @@
 {
   "format": "saiko.catalogue.sources.v1",
-  "updated": "2026-11-11",
-  "releaseStatus": "No data releases or assets published",
+  "updated": "2026-11-30",
+  "releaseStatus": "See releases/README.md for published releases and their asset inventories",
   "policy": "Distribute as much reference data as applicable terms allow. TripSit is included under its own terms, with full credit and backlink. Exclude explicit prohibitions, the WHO 2-FDCK candidate and permission-only content without written permission. Preserve scientific holds and unknowns separately from redistribution rights.",
   "sources": [
     {
@@ -9,8 +9,8 @@
       "name": "PsychonautWiki contributors, structured API",
       "url": "https://api.psychonautwiki.org/",
       "licence": "CC-BY-4.0",
-      "status": "planned",
-      "publishedAssets": [],
+      "status": "published",
+      "publishedAssets": ["catalogue-1/catalogue.sqlite"],
       "scope": "Names, classes, explicit route dose and duration ranges.",
       "conditions": "Retain source links, changes, field locators and unknown matched wiki revision. Do not include article media or infer specified forms.",
       "revision": "Retrieved 2026-10-28; matched wiki revisions unknown"
@@ -31,10 +31,10 @@
       "name": "TripSit",
       "url": "https://github.com/TripSit/drugs",
       "licence": "LicenseRef-TripSit-NonCommercial",
-      "status": "planned",
-      "publishedAssets": [],
+      "status": "published",
+      "publishedAssets": ["catalogue-1/tripsit-claims.sqlite", "catalogue-1/tripsit-data.json"],
       "scope": "Drug and combination data, including separately attributed range projections.",
-      "conditions": "Included in planned releases as separate removable files. Non-commercial use; credit TripSit and link https://combo.tripsit.me/ wherever shown. Include quick-overview/reference and individual-research notice. Preserve upstream information; describe packaging/index/unit changes. Commercial reuse and donations require their own review.",
+      "conditions": "Published as separate removable files. Non-commercial use; credit TripSit and link https://combo.tripsit.me/ wherever shown. Include quick-overview/reference and individual-research notice. Preserve upstream information; describe packaging/index/unit changes. Commercial reuse and donations require their own review.",
       "revision": "83670cb6bc8863615fcb9be081c87f061b42dea4"
     },
     {
