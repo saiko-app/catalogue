@@ -1,0 +1,3684 @@
+{
+  "assignments": [
+    {
+      "class_id": "stimulants",
+      "display_name": "2-DPMP",
+      "evidence": {
+        "locator": "#/2-dpmp/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "2-dpmp",
+        "url": "https://drugs.tripsit.me/2-dpmp",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/0/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "2-dpmp",
+      "substance_id": "ref-rwtnxjxzvghmgi-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "2-methyl-2-butanol",
+      "evidence": {
+        "locator": "#/2-methyl-2-butanol/categories/1",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "2-methyl-2-butanol",
+        "url": "https://drugs.tripsit.me/2-methyl-2-butanol",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/1/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "habit-forming",
+        "depressant",
+        "tentative"
+      ],
+      "source_id": "2-methyl-2-butanol",
+      "substance_id": "ref-msxvepnjuhwqhw-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "2-MMC",
+      "evidence": {
+        "locator": "#/2-mmc/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "2-mmc",
+        "url": "https://drugs.tripsit.me/2-mmc",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/124/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "habit-forming",
+        "tentative",
+        "research-chemical"
+      ],
+      "source_id": "2-mmc",
+      "substance_id": "ref-prgxfawamofuld-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "25E-NBOMe",
+      "evidence": {
+        "locator": "#/25e-nbome/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "25e-nbome",
+        "url": "https://drugs.tripsit.me/25e-nbome",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/3/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical"
+      ],
+      "source_id": "25e-nbome",
+      "substance_id": "ref-pxdvgfgxpvcnab-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "25G-NBOMe",
+      "evidence": {
+        "locator": "#/25g-nbome/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "25g-nbome",
+        "url": "https://drugs.tripsit.me/25g-nbome",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/4/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "25g-nbome",
+      "substance_id": "ref-vdaumfacimntda-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "25I-NBF",
+      "evidence": {
+        "locator": "#/25i-nbf/categories/1",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "25i-nbf",
+        "url": "https://drugs.tripsit.me/25i-nbf",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/5/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "tentative",
+        "psychedelic",
+        "research-chemical"
+      ],
+      "source_id": "25i-nbf",
+      "substance_id": "ref-lpbknbhmwrbpht-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "25I-NBMD",
+      "evidence": {
+        "locator": "#/25i-nbmd/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "25i-nbmd",
+        "url": "https://drugs.tripsit.me/25i-nbmd",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/6/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "25i-nbmd",
+      "substance_id": "ref-njnmipdeumtynv-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "25P-NBOMe",
+      "evidence": {
+        "locator": "#/25p-nbome/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "25p-nbome",
+        "url": "https://drugs.tripsit.me/25p-nbome",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/7/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "25p-nbome",
+      "substance_id": "ref-qhebyijrkgdfgh-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "2C-G",
+      "evidence": {
+        "locator": "#/2c-g/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "2c-g",
+        "url": "https://drugs.tripsit.me/2c-g",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/8/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "2c-g",
+      "substance_id": "ref-nfohglkglzihjq-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "2C-IP",
+      "evidence": {
+        "locator": "#/2c-ip/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "2c-ip",
+        "url": "https://drugs.tripsit.me/2c-ip",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/9/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "2c-ip",
+      "substance_id": "ref-xugpcrrumvwelt-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "2C-N",
+      "evidence": {
+        "locator": "#/2c-n/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "2c-n",
+        "url": "https://drugs.tripsit.me/2c-n",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/10/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "2c-n",
+      "substance_id": "ref-zmusdzgrrjgrao-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "2C-T-4",
+      "evidence": {
+        "locator": "#/2c-t-4/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "2c-t-4",
+        "url": "https://drugs.tripsit.me/2c-t-4",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/11/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical"
+      ],
+      "source_id": "2c-t-4",
+      "substance_id": "ref-hdyzsvkzkdpldt-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "3-CMC",
+      "evidence": {
+        "locator": "#/3-cmc/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "3-cmc",
+        "url": "https://drugs.tripsit.me/3-cmc",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/12/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "3-cmc",
+      "substance_id": "ref-voefellsaajchj-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "4-AcO-DALT",
+      "evidence": {
+        "locator": "#/4-aco-dalt/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "4-aco-dalt",
+        "url": "https://drugs.tripsit.me/4-aco-dalt",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/13/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical"
+      ],
+      "source_id": "4-aco-dalt",
+      "substance_id": "ref-wrhfdibxzyycho-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "4-AcO-DPT",
+      "evidence": {
+        "locator": "#/4-aco-dpt/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "4-aco-dpt",
+        "url": "https://drugs.tripsit.me/4-aco-dpt",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/14/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "tentative",
+        "research-chemical"
+      ],
+      "source_id": "4-aco-dpt",
+      "substance_id": "ref-krugabvnkkkcjn-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "4-Benzylpiperidine",
+      "evidence": {
+        "locator": "#/4-benzylpiperidine/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "4-benzylpiperidine",
+        "url": "https://drugs.tripsit.me/4-benzylpiperidine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/15/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "4-benzylpiperidine",
+      "substance_id": "ref-abgxadjdtpffsz-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "4-CMC",
+      "evidence": {
+        "locator": "#/4-cmc/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "4-cmc",
+        "url": "https://drugs.tripsit.me/4-cmc",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/17/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming"
+      ],
+      "source_id": "4-cmc",
+      "substance_id": "ref-uejbeyoxrngpei-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "4-EMC",
+      "evidence": {
+        "locator": "#/4-emc/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "4-emc",
+        "url": "https://drugs.tripsit.me/4-emc",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/18/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming"
+      ],
+      "source_id": "4-emc",
+      "substance_id": "ref-fuypdkfwohbuft-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "4-Fluoroethylphenidate",
+      "evidence": {
+        "locator": "#/4-fluoroethylphenidate/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "4-fluoroethylphenidate",
+        "url": "https://drugs.tripsit.me/4-fluoroethylphenidate",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/19/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "4-fluoroethylphenidate",
+      "substance_id": "ref-rkxqywfdjdysen-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "4-Fluoromethylphenidate",
+      "evidence": {
+        "locator": "#/4-fluoromethylphenidate/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "4-fluoromethylphenidate",
+        "url": "https://drugs.tripsit.me/4-fluoromethylphenidate",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/20/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "4-fluoromethylphenidate",
+      "substance_id": "ref-xisbajbpdvrspg-chwsqxevsa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "4-Fluoropentedrone",
+      "evidence": {
+        "locator": "#/4-fluoropentedrone/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "4-fluoropentedrone",
+        "url": "https://drugs.tripsit.me/4-fluoropentedrone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/21/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "tentative",
+        "habit-forming"
+      ],
+      "source_id": "4-fluoropentedrone",
+      "substance_id": "ref-qbfxbducrnghsa-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "4-HO-MPMI",
+      "evidence": {
+        "locator": "#/4-ho-mpmi/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "4-ho-mpmi",
+        "url": "https://drugs.tripsit.me/4-ho-mpmi",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/22/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "4-ho-mpmi",
+      "substance_id": "ref-xyrkpzyrlswabb-llvkdonjsa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "4-MeO-MiPT",
+      "evidence": {
+        "locator": "#/4-meo-mipt/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "4-meo-mipt",
+        "url": "https://drugs.tripsit.me/4-meo-mipt",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/23/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "4-meo-mipt",
+      "substance_id": "ref-bjiwlhlnptwsgd-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "4-METHYLAMINOREX",
+      "evidence": {
+        "locator": "#/4-methylaminorex/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "4-methylaminorex",
+        "url": "https://drugs.tripsit.me/4-methylaminorex",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/24/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "habit-forming",
+        "tentative",
+        "research-chemical"
+      ],
+      "source_id": "4-methylaminorex",
+      "substance_id": "ref-ljqbmydfwfgesc-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "4-MPD",
+      "evidence": {
+        "locator": "#/4-mpd/categories/1",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "4-mpd",
+        "url": "https://drugs.tripsit.me/4-mpd",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/25/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "tentative",
+        "stimulant",
+        "habit-forming"
+      ],
+      "source_id": "4-mpd",
+      "substance_id": "ref-akvkbedackjnpo-uhfffaoysa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "4-MTA",
+      "evidence": {
+        "locator": "#/4-mta/categories/1",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "4-mta",
+        "url": "https://drugs.tripsit.me/4-mta",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/26/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "research-chemical",
+        "empathogen",
+        "tentative"
+      ],
+      "source_id": "4-mta",
+      "substance_id": "ref-olewmkvpsucnlg-uhfffaoysa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "5-APDB",
+      "evidence": {
+        "locator": "#/5-apdb/categories/3",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "5-apdb",
+        "url": "https://drugs.tripsit.me/5-apdb",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/27/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/5-apdb/categories/1",
+          "original_class": "psychedelic",
+          "provider": "tripsit",
+          "source_id": "5-apdb",
+          "url": "https://drugs.tripsit.me/5-apdb",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/5-apdb/categories/0",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "5-apdb",
+          "url": "https://drugs.tripsit.me/5-apdb",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "stimulant",
+        "psychedelic",
+        "research-chemical",
+        "empathogen",
+        "habit-forming"
+      ],
+      "source_id": "5-apdb",
+      "substance_id": "ref-pztjxzkntpcpjl-uhfffaoysa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "5-APDI",
+      "evidence": {
+        "locator": "#/5-apdi/categories/0",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "5-apdi",
+        "url": "https://drugs.tripsit.me/5-apdi",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/28/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "empathogen",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "5-apdi",
+      "substance_id": "ref-qyvnzhbqyjrlex-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "5-DBFPV",
+      "evidence": {
+        "locator": "#/5-dbfpv/categories/1",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "5-dbfpv",
+        "url": "https://drugs.tripsit.me/5-dbfpv",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/29/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "tentative",
+        "stimulant",
+        "habit-forming",
+        "research-chemical"
+      ],
+      "source_id": "5-dbfpv",
+      "substance_id": "ref-cigwuzubqbqzao-uhfffaoysa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "5-EAPB",
+      "evidence": {
+        "locator": "#/5-eapb/categories/3",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "5-eapb",
+        "url": "https://drugs.tripsit.me/5-eapb",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/30/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/5-eapb/categories/1",
+          "original_class": "psychedelic",
+          "provider": "tripsit",
+          "source_id": "5-eapb",
+          "url": "https://drugs.tripsit.me/5-eapb",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/5-eapb/categories/0",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "5-eapb",
+          "url": "https://drugs.tripsit.me/5-eapb",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "stimulant",
+        "psychedelic",
+        "research-chemical",
+        "empathogen",
+        "habit-forming"
+      ],
+      "source_id": "5-eapb",
+      "substance_id": "ref-zbzddoarnpamsp-uhfffaoysa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "5-IAI",
+      "evidence": {
+        "locator": "#/5-iai/categories/4",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "5-iai",
+        "url": "https://drugs.tripsit.me/5-iai",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/31/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/5-iai/categories/1",
+          "original_class": "psychedelic",
+          "provider": "tripsit",
+          "source_id": "5-iai",
+          "url": "https://drugs.tripsit.me/5-iai",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/5-iai/categories/0",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "5-iai",
+          "url": "https://drugs.tripsit.me/5-iai",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "stimulant",
+        "psychedelic",
+        "research-chemical",
+        "habit-forming",
+        "empathogen"
+      ],
+      "source_id": "5-iai",
+      "substance_id": "ref-bihpycddpgnwqo-uhfffaoysa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "5-MAPDB",
+      "evidence": {
+        "locator": "#/5-mapdb/categories/3",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "5-mapdb",
+        "url": "https://drugs.tripsit.me/5-mapdb",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/32/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/5-mapdb/categories/1",
+          "original_class": "psychedelic",
+          "provider": "tripsit",
+          "source_id": "5-mapdb",
+          "url": "https://drugs.tripsit.me/5-mapdb",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/5-mapdb/categories/0",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "5-mapdb",
+          "url": "https://drugs.tripsit.me/5-mapdb",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "stimulant",
+        "psychedelic",
+        "research-chemical",
+        "empathogen"
+      ],
+      "source_id": "5-mapdb",
+      "substance_id": "ref-plqtzocluhhcoi-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "5-MeO-DPT",
+      "evidence": {
+        "locator": "#/5-meo-dpt/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "5-meo-dpt",
+        "url": "https://drugs.tripsit.me/5-meo-dpt",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/33/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical"
+      ],
+      "source_id": "5-meo-dpt",
+      "substance_id": "ref-pnhpvnbklqwbkh-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "5-MeO-EiPT",
+      "evidence": {
+        "locator": "#/5-meo-eipt/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "5-meo-eipt",
+        "url": "https://drugs.tripsit.me/5-meo-eipt",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/34/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "5-meo-eipt",
+      "substance_id": "ref-vveqxdhsgnbflz-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "5-MeO-MALT",
+      "evidence": {
+        "locator": "#/5-meo-malt/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "5-meo-malt",
+        "url": "https://drugs.tripsit.me/5-meo-malt",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/35/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical"
+      ],
+      "source_id": "5-meo-malt",
+      "substance_id": "ref-ajhgtcbmuijsql-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "5-MeO-MET",
+      "evidence": {
+        "locator": "#/5-meo-met/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "5-meo-met",
+        "url": "https://drugs.tripsit.me/5-meo-met",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/36/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical"
+      ],
+      "source_id": "5-meo-met",
+      "substance_id": "ref-avecdewgcolcpz-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "5-MeO-NIPT",
+      "evidence": {
+        "locator": "#/5-meo-nipt/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "5-meo-nipt",
+        "url": "https://drugs.tripsit.me/5-meo-nipt",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/37/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "tentative",
+        "research-chemical"
+      ],
+      "source_id": "5-meo-nipt",
+      "substance_id": "ref-qqzjnzjnpdorbo-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "5-MeO-PYR-T",
+      "evidence": {
+        "locator": "#/5-meo-pyr-t/categories/2",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "5-meo-pyr-t",
+        "url": "https://drugs.tripsit.me/5-meo-pyr-t",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/38/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "tentative",
+        "research-chemical",
+        "psychedelic"
+      ],
+      "source_id": "5-meo-pyr-t",
+      "substance_id": "ref-kaasyknznpwpqg-uhfffaoysa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "6-MAPB",
+      "evidence": {
+        "locator": "#/6-mapb/categories/3",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "6-mapb",
+        "url": "https://drugs.tripsit.me/6-mapb",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/39/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/6-mapb/categories/1",
+          "original_class": "psychedelic",
+          "provider": "tripsit",
+          "source_id": "6-mapb",
+          "url": "https://drugs.tripsit.me/6-mapb",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/6-mapb/categories/0",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "6-mapb",
+          "url": "https://drugs.tripsit.me/6-mapb",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "stimulant",
+        "psychedelic",
+        "research-chemical",
+        "empathogen",
+        "habit-forming"
+      ],
+      "source_id": "6-mapb",
+      "substance_id": "ref-qlaaurqyeaehbo-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Adinazolam",
+      "evidence": {
+        "locator": "#/adinazolam/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "adinazolam",
+        "url": "https://drugs.tripsit.me/adinazolam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/40/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "adinazolam",
+      "substance_id": "ref-gjslomwrlaldct-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Afloqualone",
+      "evidence": {
+        "locator": "#/afloqualone/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "afloqualone",
+        "url": "https://drugs.tripsit.me/afloqualone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/41/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "afloqualone",
+      "substance_id": "ref-vdoswxidetxfet-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "AH-7921",
+      "evidence": {
+        "locator": "#/ah-7921/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "ah-7921",
+        "url": "https://drugs.tripsit.me/ah-7921",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/42/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/ah-7921/categories/3",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "ah-7921",
+          "url": "https://drugs.tripsit.me/ah-7921",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "research-chemical",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "ah-7921",
+      "substance_id": "ref-jmzrofppexctst-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "ALEPH-2",
+      "evidence": {
+        "locator": "#/aleph-2/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "aleph-2",
+        "url": "https://drugs.tripsit.me/aleph-2",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/43/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "aleph-2",
+      "substance_id": "ref-mcycodjkxujsat-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Allobarbital",
+      "evidence": {
+        "locator": "#/allobarbital/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "allobarbital",
+        "url": "https://drugs.tripsit.me/allobarbital",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/44/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "barbiturate",
+        "tentative",
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "allobarbital",
+      "substance_id": "ref-fdqgnlowmmvrql-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Aminorex",
+      "evidence": {
+        "locator": "#/aminorex/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "aminorex",
+        "url": "https://drugs.tripsit.me/aminorex",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/47/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "aminorex",
+      "substance_id": "ref-syaktdieapmbal-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Bromadol",
+      "evidence": {
+        "locator": "#/bromadol/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "bromadol",
+        "url": "https://drugs.tripsit.me/bromadol",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/49/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/bromadol/categories/1",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "bromadol",
+          "url": "https://drugs.tripsit.me/bromadol",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "depressant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "bromadol",
+      "substance_id": "ref-prsutwwkyivbeu-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Bromazepam",
+      "evidence": {
+        "locator": "#/bromazepam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "bromazepam",
+        "url": "https://drugs.tripsit.me/bromazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "published-drug-record",
+        "locator": "#/claims/84/substances/0",
+        "path": "App/Saiko/Resources/tripsit-index.json",
+        "sha256": "aaf5c32826ff4a2d67d23339f549cf3f6c4216588fd9e8196a2283b78520bedf"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "bromazepam",
+      "substance_id": "pw-bromazepam"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Buphedrone",
+      "evidence": {
+        "locator": "#/buphedrone/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "buphedrone",
+        "url": "https://drugs.tripsit.me/buphedrone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/50/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming"
+      ],
+      "source_id": "buphedrone",
+      "substance_id": "ref-ddpmgimjsruuln-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Butyrfentanyl",
+      "evidence": {
+        "locator": "#/butyrfentanyl/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "butyrfentanyl",
+        "url": "https://drugs.tripsit.me/butyrfentanyl",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/51/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/butyrfentanyl/categories/4",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "butyrfentanyl",
+          "url": "https://drugs.tripsit.me/butyrfentanyl",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "research-chemical",
+        "habit-forming",
+        "tentative",
+        "depressant"
+      ],
+      "source_id": "butyrfentanyl",
+      "substance_id": "ref-qqomyeqlwqjrkk-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Camazepam",
+      "evidence": {
+        "locator": "#/camazepam/categories/3",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "camazepam",
+        "url": "https://drugs.tripsit.me/camazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/52/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "tentative",
+        "depressant"
+      ],
+      "source_id": "camazepam",
+      "substance_id": "ref-pxbvexgrhzfeof-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "Changa",
+      "evidence": {
+        "locator": "#/changa/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "changa",
+        "url": "https://drugs.tripsit.me/changa",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "published-drug-record",
+        "locator": "#/claims/92/substances/0",
+        "path": "App/Saiko/Resources/tripsit-index.json",
+        "sha256": "aaf5c32826ff4a2d67d23339f549cf3f6c4216588fd9e8196a2283b78520bedf"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "tentative"
+      ],
+      "source_id": "changa",
+      "substance_id": "pw-changa"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Chloral hydrate",
+      "evidence": {
+        "locator": "#/noctec/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "noctec",
+        "url": "https://drugs.tripsit.me/noctec",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/97/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "noctec",
+      "substance_id": "ref-rnfndjaibtyoql-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Cinolazepam",
+      "evidence": {
+        "locator": "#/cinolazepam/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "cinolazepam",
+        "url": "https://drugs.tripsit.me/cinolazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/128/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "cinolazepam",
+      "substance_id": "ref-xaxmyhmktcnrrz-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Clomethiazole",
+      "evidence": {
+        "locator": "#/clomethiazole/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "clomethiazole",
+        "url": "https://drugs.tripsit.me/clomethiazole",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/53/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "research-chemical",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "clomethiazole",
+      "substance_id": "ref-pclitldotjtvdj-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Cloniprazepam",
+      "evidence": {
+        "locator": "#/cloniprazepam/categories/1",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "cloniprazepam",
+        "url": "https://drugs.tripsit.me/cloniprazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/54/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "depressant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "cloniprazepam",
+      "substance_id": "ref-ccsykgylsfxnta-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Clonitazene",
+      "evidence": {
+        "locator": "#/clonitazene/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "clonitazene",
+        "url": "https://drugs.tripsit.me/clonitazene",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/55/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/clonitazene/categories/2",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "clonitazene",
+          "url": "https://drugs.tripsit.me/clonitazene",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "habit-forming",
+        "depressant",
+        "research-chemical"
+      ],
+      "source_id": "clonitazene",
+      "substance_id": "ref-gpzldqaebhtmpg-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Clotiazepam",
+      "evidence": {
+        "locator": "#/clotiazepam/categories/3",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "clotiazepam",
+        "url": "https://drugs.tripsit.me/clotiazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/56/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "tentative",
+        "depressant"
+      ],
+      "source_id": "clotiazepam",
+      "substance_id": "ref-chbrhodlkozepz-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Cloxazolam",
+      "evidence": {
+        "locator": "#/cloxazolam/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "cloxazolam",
+        "url": "https://drugs.tripsit.me/cloxazolam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/57/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "cloxazolam",
+      "substance_id": "ref-zixnzobdfksqtc-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "Cyclopropylmescaline",
+      "evidence": {
+        "locator": "#/cyclopropylmescaline/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "cyclopropylmescaline",
+        "url": "https://drugs.tripsit.me/cyclopropylmescaline",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/58/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "tentative",
+        "research-chemical"
+      ],
+      "source_id": "cyclopropylmescaline",
+      "substance_id": "ref-lntbhkzmyjthth-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Delorazepam",
+      "evidence": {
+        "locator": "#/delorazepam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "delorazepam",
+        "url": "https://drugs.tripsit.me/delorazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/59/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "delorazepam",
+      "substance_id": "ref-chifcdoiprchcf-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Desmethylflunitrazepam",
+      "evidence": {
+        "locator": "#/desmethylflunitrazepam/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "desmethylflunitrazepam",
+        "url": "https://drugs.tripsit.me/desmethylflunitrazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/60/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "benzodiazepine",
+        "habit-forming",
+        "research-chemical"
+      ],
+      "source_id": "desmethylflunitrazepam",
+      "substance_id": "ref-kngigrdybqpxkq-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Dextromoramide",
+      "evidence": {
+        "locator": "#/palfium/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "palfium",
+        "url": "https://drugs.tripsit.me/palfium",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/100/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/palfium/categories/2",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "palfium",
+          "url": "https://drugs.tripsit.me/palfium",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "palfium",
+      "substance_id": "ref-inunxtsaacvkjs-oaqylsrusa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "Dimemebfe",
+      "evidence": {
+        "locator": "#/dimemebfe/categories/2",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "dimemebfe",
+        "url": "https://drugs.tripsit.me/dimemebfe",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/62/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/dimemebfe/categories/1",
+          "original_class": "psychedelic",
+          "provider": "tripsit",
+          "source_id": "dimemebfe",
+          "url": "https://drugs.tripsit.me/dimemebfe",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "research-chemical",
+        "psychedelic",
+        "empathogen",
+        "tentative"
+      ],
+      "source_id": "dimemebfe",
+      "substance_id": "ref-wbpqjtboqcctfx-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Dimethocaine",
+      "evidence": {
+        "locator": "#/dimethocaine/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "dimethocaine",
+        "url": "https://drugs.tripsit.me/dimethocaine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/63/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "dimethocaine",
+      "substance_id": "ref-owqiuqkmmpdhqq-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Dipipanone",
+      "evidence": {
+        "locator": "#/dipipanone/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "dipipanone",
+        "url": "https://drugs.tripsit.me/dipipanone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/65/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/dipipanone/categories/1",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "dipipanone",
+          "url": "https://drugs.tripsit.me/dipipanone",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/dipipanone/categories/3",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "dipipanone",
+          "url": "https://drugs.tripsit.me/dipipanone",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "depressant",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "dipipanone",
+      "substance_id": "ref-svdhszfeqyxrdc-uhfffaoysa-n"
+    },
+    {
+      "class_id": "nootropics",
+      "display_name": "Fasoracetam",
+      "evidence": {
+        "locator": "#/fasoracetam/categories/1",
+        "original_class": "nootropic",
+        "provider": "tripsit",
+        "source_id": "fasoracetam",
+        "url": "https://drugs.tripsit.me/fasoracetam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/129/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "research-chemical",
+        "nootropic",
+        "tentative"
+      ],
+      "source_id": "fasoracetam",
+      "substance_id": "ref-gowrrbabhqujmx-mrvpvssysa-n"
+    },
+    {
+      "class_id": "dissociatives",
+      "display_name": "Fluorolintane",
+      "evidence": {
+        "locator": "#/fluorolintane/categories/3",
+        "original_class": "dissociative",
+        "provider": "tripsit",
+        "source_id": "fluorolintane",
+        "url": "https://drugs.tripsit.me/fluorolintane",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/68/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "research-chemical",
+        "habit-forming",
+        "tentative",
+        "dissociative"
+      ],
+      "source_id": "fluorolintane",
+      "substance_id": "ref-zagwvxyvnfpclw-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Flutazolam",
+      "evidence": {
+        "locator": "#/flutazolam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "flutazolam",
+        "url": "https://drugs.tripsit.me/flutazolam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/69/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "flutazolam",
+      "substance_id": "ref-wmfsstnvxwnlki-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Flutoprazepam",
+      "evidence": {
+        "locator": "#/flutoprazepam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "flutoprazepam",
+        "url": "https://drugs.tripsit.me/flutoprazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/70/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "flutoprazepam",
+      "substance_id": "ref-ofvxpdxxvsgepx-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Furanylfentanyl",
+      "evidence": {
+        "locator": "#/furanylfentanyl/categories/3",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "furanylfentanyl",
+        "url": "https://drugs.tripsit.me/furanylfentanyl",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/71/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/furanylfentanyl/categories/4",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "furanylfentanyl",
+          "url": "https://drugs.tripsit.me/furanylfentanyl",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "research-chemical",
+        "habit-forming",
+        "tentative",
+        "opioid",
+        "depressant"
+      ],
+      "source_id": "furanylfentanyl",
+      "substance_id": "ref-fzjvhwisugffqv-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Glutethimide",
+      "evidence": {
+        "locator": "#/glutethimide/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "glutethimide",
+        "url": "https://drugs.tripsit.me/glutethimide",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/72/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "glutethimide",
+      "substance_id": "ref-jmbqkkajikawkf-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Halazepam",
+      "evidence": {
+        "locator": "#/halazepam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "halazepam",
+        "url": "https://drugs.tripsit.me/halazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/73/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "halazepam",
+      "substance_id": "ref-wyclkvqlvuqknz-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "HDEP-28",
+      "evidence": {
+        "locator": "#/hdep-28/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "hdep-28",
+        "url": "https://drugs.tripsit.me/hdep-28",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/74/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "tentative",
+        "habit-forming"
+      ],
+      "source_id": "hdep-28",
+      "substance_id": "ref-otqvtbphzrartl-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "HDMP-28",
+      "evidence": {
+        "locator": "#/hdmp-28/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "hdmp-28",
+        "url": "https://drugs.tripsit.me/hdmp-28",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/75/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "tentative",
+        "habit-forming"
+      ],
+      "source_id": "hdmp-28",
+      "substance_id": "ref-dnrnsijbscbesj-iagownofsa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Hexobarbital",
+      "evidence": {
+        "locator": "#/hexobarbital/categories/1",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "hexobarbital",
+        "url": "https://drugs.tripsit.me/hexobarbital",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/76/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "barbiturate",
+        "depressant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "hexobarbital",
+      "substance_id": "ref-uyxawhwodhrrmr-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Isomethadone",
+      "evidence": {
+        "locator": "#/isomethadone/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "isomethadone",
+        "url": "https://drugs.tripsit.me/isomethadone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/77/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/isomethadone/categories/3",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "isomethadone",
+          "url": "https://drugs.tripsit.me/isomethadone",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "habit-forming",
+        "tentative",
+        "depressant"
+      ],
+      "source_id": "isomethadone",
+      "substance_id": "ref-ifkpljwieqbpgg-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "Isoproscaline",
+      "evidence": {
+        "locator": "#/isoproscaline/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "isoproscaline",
+        "url": "https://drugs.tripsit.me/isoproscaline",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/78/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "isoproscaline",
+      "substance_id": "ref-ubnhynymuorham-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Kava",
+      "evidence": {
+        "locator": "#/kava/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "kava",
+        "url": "https://drugs.tripsit.me/kava",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "published-drug-record",
+        "locator": "#/claims/143/substances/0",
+        "path": "App/Saiko/Resources/tripsit-index.json",
+        "sha256": "aaf5c32826ff4a2d67d23339f549cf3f6c4216588fd9e8196a2283b78520bedf"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "kava",
+      "substance_id": "pw-kava"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Ketobemidone",
+      "evidence": {
+        "locator": "#/ketobemidone/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "ketobemidone",
+        "url": "https://drugs.tripsit.me/ketobemidone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/131/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/ketobemidone/categories/2",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "ketobemidone",
+          "url": "https://drugs.tripsit.me/ketobemidone",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "ketobemidone",
+      "substance_id": "ref-alfgkmxhousvad-uhfffaoysa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "MBDB",
+      "evidence": {
+        "locator": "#/mbdb/categories/3",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "mbdb",
+        "url": "https://drugs.tripsit.me/mbdb",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/79/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/mbdb/categories/0",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "mbdb",
+          "url": "https://drugs.tripsit.me/mbdb",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "tentative",
+        "empathogen",
+        "habit-forming"
+      ],
+      "source_id": "mbdb",
+      "substance_id": "ref-uswvwjsajaeehq-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Mebroqualone",
+      "evidence": {
+        "locator": "#/mebroqualone/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "mebroqualone",
+        "url": "https://drugs.tripsit.me/mebroqualone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/132/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "research-chemical",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "mebroqualone",
+      "substance_id": "ref-nbusapjnasskbp-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Meclonazepam",
+      "evidence": {
+        "locator": "#/meclonazepam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "meclonazepam",
+        "url": "https://drugs.tripsit.me/meclonazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/80/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant",
+        "tentative"
+      ],
+      "source_id": "meclonazepam",
+      "substance_id": "ref-lmuvyjcafwgnsy-vifpvbqesa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Metaclazepam",
+      "evidence": {
+        "locator": "#/metaclazepam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "metaclazepam",
+        "url": "https://drugs.tripsit.me/metaclazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/82/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "habit-forming",
+        "tentative",
+        "depressant"
+      ],
+      "source_id": "metaclazepam",
+      "substance_id": "ref-wabyccjharsrbh-uhfffaoysa-n"
+    },
+    {
+      "class_id": "entactogens",
+      "display_name": "Methamnetamine",
+      "evidence": {
+        "locator": "#/methamnetamine/categories/4",
+        "original_class": "empathogen",
+        "provider": "tripsit",
+        "source_id": "methamnetamine",
+        "url": "https://drugs.tripsit.me/methamnetamine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/83/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/methamnetamine/categories/0",
+          "original_class": "psychedelic",
+          "provider": "tripsit",
+          "source_id": "methamnetamine",
+          "url": "https://drugs.tripsit.me/methamnetamine",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/methamnetamine/categories/1",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "methamnetamine",
+          "url": "https://drugs.tripsit.me/methamnetamine",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "psychedelic",
+        "stimulant",
+        "research-chemical",
+        "tentative",
+        "empathogen",
+        "habit-forming"
+      ],
+      "source_id": "methamnetamine",
+      "substance_id": "ref-bwwwolyzmkacsb-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Methedrone",
+      "evidence": {
+        "locator": "#/methedrone/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "methedrone",
+        "url": "https://drugs.tripsit.me/methedrone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/84/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming"
+      ],
+      "source_id": "methedrone",
+      "substance_id": "ref-mquihbqdyyaemh-uhfffaoysa-n"
+    },
+    {
+      "class_id": "dissociatives",
+      "display_name": "Methoxyketamine",
+      "evidence": {
+        "locator": "#/methoxyketamine/categories/0",
+        "original_class": "dissociative",
+        "provider": "tripsit",
+        "source_id": "methoxyketamine",
+        "url": "https://drugs.tripsit.me/methoxyketamine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/85/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "dissociative",
+        "research-chemical",
+        "habit-forming"
+      ],
+      "source_id": "methoxyketamine",
+      "substance_id": "ref-oyauvhorxfuvaj-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Methylmethaqualone",
+      "evidence": {
+        "locator": "#/methylmethaqualone/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "methylmethaqualone",
+        "url": "https://drugs.tripsit.me/methylmethaqualone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/87/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "research-chemical",
+        "habit-forming"
+      ],
+      "source_id": "methylmethaqualone",
+      "substance_id": "ref-mpmdmuroziyiim-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "Mexamine",
+      "evidence": {
+        "locator": "#/mexamine/categories/0",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "mexamine",
+        "url": "https://drugs.tripsit.me/mexamine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/88/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "psychedelic",
+        "tentative"
+      ],
+      "source_id": "mexamine",
+      "substance_id": "ref-jtejppkmybdemy-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Mexazolam",
+      "evidence": {
+        "locator": "#/mexazolam/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "mexazolam",
+        "url": "https://drugs.tripsit.me/mexazolam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/89/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "mexazolam",
+      "substance_id": "ref-anucdxcticzjrh-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Morpheridine",
+      "evidence": {
+        "locator": "#/morpheridine/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "morpheridine",
+        "url": "https://drugs.tripsit.me/morpheridine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/90/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/morpheridine/categories/1",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "morpheridine",
+          "url": "https://drugs.tripsit.me/morpheridine",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "depressant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "morpheridine",
+      "substance_id": "ref-jdedmckqpkgsax-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Naphyrone",
+      "evidence": {
+        "locator": "#/naphyrone/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "naphyrone",
+        "url": "https://drugs.tripsit.me/naphyrone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/91/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming"
+      ],
+      "source_id": "naphyrone",
+      "substance_id": "ref-dtnupbsoodgrkw-uhfffaoysa-n"
+    },
+    {
+      "class_id": "nootropics",
+      "display_name": "Nefiracetam",
+      "evidence": {
+        "locator": "#/nefiracetam/categories/0",
+        "original_class": "nootropic",
+        "provider": "tripsit",
+        "source_id": "nefiracetam",
+        "url": "https://drugs.tripsit.me/nefiracetam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/92/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "nootropic",
+        "tentative",
+        "research-chemical"
+      ],
+      "source_id": "nefiracetam",
+      "substance_id": "ref-nghtxzcklwzpgk-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Nicomorphine",
+      "evidence": {
+        "locator": "#/nicomorphine/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "nicomorphine",
+        "url": "https://drugs.tripsit.me/nicomorphine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/93/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/nicomorphine/categories/1",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "nicomorphine",
+          "url": "https://drugs.tripsit.me/nicomorphine",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "depressant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "nicomorphine",
+      "substance_id": "ref-hndxbgyrmhrufn-civuwbihsa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Nimetazepam",
+      "evidence": {
+        "locator": "#/nimetazepam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "nimetazepam",
+        "url": "https://drugs.tripsit.me/nimetazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/94/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "nimetazepam",
+      "substance_id": "ref-gwuszquvevmbpi-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Nitracaine",
+      "evidence": {
+        "locator": "#/nitracaine/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "nitracaine",
+        "url": "https://drugs.tripsit.me/nitracaine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/95/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "tentative",
+        "habit-forming"
+      ],
+      "source_id": "nitracaine",
+      "substance_id": "ref-sptietjwcccjse-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Nitrazolam",
+      "evidence": {
+        "locator": "#/nitrazolam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "nitrazolam",
+        "url": "https://drugs.tripsit.me/nitrazolam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/96/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant",
+        "tentative"
+      ],
+      "source_id": "nitrazolam",
+      "substance_id": "ref-oyrpnabwthdofk-uhfffaoysa-n"
+    },
+    {
+      "class_id": "nootropics",
+      "display_name": "Noopept",
+      "evidence": {
+        "locator": "#/noopept/categories/1",
+        "original_class": "nootropic",
+        "provider": "tripsit",
+        "source_id": "noopept",
+        "url": "https://drugs.tripsit.me/noopept",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/98/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "research-chemical",
+        "nootropic"
+      ],
+      "source_id": "noopept",
+      "substance_id": "ref-pjnsmubmsnaeen-aweznqclsa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Nordazepam",
+      "evidence": {
+        "locator": "#/nordazepam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "nordazepam",
+        "url": "https://drugs.tripsit.me/nordazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/99/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "nordazepam",
+      "substance_id": "ref-akplhcdwdrpjgd-uhfffaoysa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Parafluorofentanyl",
+      "evidence": {
+        "locator": "#/parafluorofentanyl/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "parafluorofentanyl",
+        "url": "https://drugs.tripsit.me/parafluorofentanyl",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/101/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/parafluorofentanyl/categories/1",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "parafluorofentanyl",
+          "url": "https://drugs.tripsit.me/parafluorofentanyl",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "depressant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "parafluorofentanyl",
+      "substance_id": "ref-kxubavlijftasz-uhfffaoysa-n"
+    },
+    {
+      "class_id": "psychedelics",
+      "display_name": "Pentylone",
+      "evidence": {
+        "locator": "#/pentylone/categories/1",
+        "original_class": "psychedelic",
+        "provider": "tripsit",
+        "source_id": "pentylone",
+        "url": "https://drugs.tripsit.me/pentylone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/133/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/pentylone/categories/0",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "pentylone",
+          "url": "https://drugs.tripsit.me/pentylone",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "stimulant",
+        "psychedelic",
+        "research-chemical",
+        "habit-forming"
+      ],
+      "source_id": "pentylone",
+      "substance_id": "ref-dfmlulieuuxxsa-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Phenazepam",
+      "evidence": {
+        "locator": "#/phenazepam/categories/3",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "phenazepam",
+        "url": "https://drugs.tripsit.me/phenazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/134/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "research-chemical",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "phenazepam",
+      "substance_id": "ref-cgmjqqjswirrrl-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Phenetrazine",
+      "evidence": {
+        "locator": "#/phenetrazine/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "phenetrazine",
+        "url": "https://drugs.tripsit.me/phenetrazine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/102/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "phenetrazine",
+      "substance_id": "ref-domavihzfhqqhf-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Phenmetrazine",
+      "evidence": {
+        "locator": "#/phenmetrazine/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "phenmetrazine",
+        "url": "https://drugs.tripsit.me/phenmetrazine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/135/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "habit-forming"
+      ],
+      "source_id": "phenmetrazine",
+      "substance_id": "ref-oobhfesnszdwiu-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Phentermine",
+      "evidence": {
+        "locator": "#/phentermine/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "phentermine",
+        "url": "https://drugs.tripsit.me/phentermine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "published-drug-record",
+        "locator": "#/claims/190/substances/0",
+        "path": "App/Saiko/Resources/tripsit-index.json",
+        "sha256": "aaf5c32826ff4a2d67d23339f549cf3f6c4216588fd9e8196a2283b78520bedf"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "tentative"
+      ],
+      "source_id": "phentermine",
+      "substance_id": "pw-phentermine"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Picamilon",
+      "evidence": {
+        "locator": "#/picamilon/categories/1",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "picamilon",
+        "url": "https://drugs.tripsit.me/picamilon",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/136/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/picamilon/categories/0",
+          "original_class": "nootropic",
+          "provider": "tripsit",
+          "source_id": "picamilon",
+          "url": "https://drugs.tripsit.me/picamilon",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "nootropic",
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "picamilon",
+      "substance_id": "ref-najvraraunyndx-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Pinazepam",
+      "evidence": {
+        "locator": "#/pinazepam/categories/1",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "pinazepam",
+        "url": "https://drugs.tripsit.me/pinazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/103/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "pinazepam",
+      "substance_id": "ref-mfzoskppvcifmt-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Rilmazafone",
+      "evidence": {
+        "locator": "#/rilmazafone/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "rilmazafone",
+        "url": "https://drugs.tripsit.me/rilmazafone",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/105/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "rilmazafone",
+      "substance_id": "ref-kyhfrcpligodfh-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "RTI-111",
+      "evidence": {
+        "locator": "#/rti-111/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "rti-111",
+        "url": "https://drugs.tripsit.me/rti-111",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/106/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "tentative",
+        "habit-forming"
+      ],
+      "source_id": "rti-111",
+      "substance_id": "ref-rhwdqyhgqizsgw-lzrdfdpjsa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Tetrazepam",
+      "evidence": {
+        "locator": "#/tetrazepam/categories/2",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "tetrazepam",
+        "url": "https://drugs.tripsit.me/tetrazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/107/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "habit-forming",
+        "depressant"
+      ],
+      "source_id": "tetrazepam",
+      "substance_id": "ref-iqwyaqchyzhjos-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Thiopropamine",
+      "evidence": {
+        "locator": "#/thiopropamine/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "thiopropamine",
+        "url": "https://drugs.tripsit.me/thiopropamine",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/108/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "habit-forming",
+        "research-chemical"
+      ],
+      "source_id": "thiopropamine",
+      "substance_id": "ref-nyvqqtogylbbdq-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Tolibut",
+      "evidence": {
+        "locator": "#/tolibut/categories/0",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "tolibut",
+        "url": "https://drugs.tripsit.me/tolibut",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/109/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "depressant",
+        "habit-forming",
+        "research-chemical",
+        "tentative"
+      ],
+      "source_id": "tolibut",
+      "substance_id": "ref-mszrpurxkhmsff-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "Troparil",
+      "evidence": {
+        "locator": "#/troparil/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "troparil",
+        "url": "https://drugs.tripsit.me/troparil",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/137/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "tentative",
+        "habit-forming"
+      ],
+      "source_id": "troparil",
+      "substance_id": "ref-omboxylbbhnwhl-yjnkxojesa-n"
+    },
+    {
+      "class_id": "opioids",
+      "display_name": "Valerylfentanyl",
+      "evidence": {
+        "locator": "#/valerylfentanyl/categories/0",
+        "original_class": "opioid",
+        "provider": "tripsit",
+        "source_id": "valerylfentanyl",
+        "url": "https://drugs.tripsit.me/valerylfentanyl",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/110/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [
+        {
+          "locator": "#/valerylfentanyl/categories/1",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "valerylfentanyl",
+          "url": "https://drugs.tripsit.me/valerylfentanyl",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "review": "reviewed",
+      "rule": "source-precedence",
+      "source_categories": [
+        "opioid",
+        "depressant",
+        "research-chemical",
+        "tentative",
+        "habit-forming"
+      ],
+      "source_id": "valerylfentanyl",
+      "substance_id": "ref-vccpxhwajywqmr-uhfffaoysa-n"
+    },
+    {
+      "class_id": "depressants",
+      "display_name": "Zolazepam",
+      "evidence": {
+        "locator": "#/zolazepam/categories/1",
+        "original_class": "depressant",
+        "provider": "tripsit",
+        "source_id": "zolazepam",
+        "url": "https://drugs.tripsit.me/zolazepam",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/111/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "benzodiazepine",
+        "depressant",
+        "habit-forming"
+      ],
+      "source_id": "zolazepam",
+      "substance_id": "ref-gdscfoshsowndl-uhfffaoysa-n"
+    },
+    {
+      "class_id": "stimulants",
+      "display_name": "α-PHP",
+      "evidence": {
+        "locator": "#/alpha-php/categories/0",
+        "original_class": "stimulant",
+        "provider": "tripsit",
+        "source_id": "alpha-php",
+        "url": "https://drugs.tripsit.me/alpha-php",
+        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+      },
+      "identity": {
+        "kind": "confirmed-reference-identity",
+        "locator": "#/45/records/0",
+        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+      },
+      "other_labels": [],
+      "review": "reviewed",
+      "rule": "single-source-class",
+      "source_categories": [
+        "stimulant",
+        "research-chemical",
+        "habit-forming",
+        "tentative"
+      ],
+      "source_id": "alpha-php",
+      "substance_id": "ref-kyijlddxqwbngx-uhfffaoysa-n"
+    }
+  ],
+  "base_sha256": "3b79db66020035338ac025190a8f248db5c6a0d71a3eaa8b0c5dbb27e1cec97c",
+  "base_version": "2026-12-05.catalogue-classes.2",
+  "cannabinoid_revision": {
+    "previous_supplement_sha256": "599677794b45ee5b952efebffac2833b755e7a51c56c5dc108ed1f9ca7bf4c37",
+    "remaining_by_reason": {
+      "class-applicability-hold": 2,
+      "identity-hold": 4,
+      "inactive-source-record": 4,
+      "no-exact-tripsit-record": 87,
+      "no-mapped-tripsit-category": 6
+    },
+    "review": {
+      "checked": 10,
+      "initial": {
+        "candidate_sha256": "c9f1a7a4eef194996ca27f839f3f37f970a6e3b6c5114b7bdc27027b4594b641",
+        "receipt_sha256": "0c8da778bd165741c08dd61e94e10cf5a9011f2020dd498a3481b80941485766"
+      },
+      "recheck": {
+        "candidate_sha256": "36487986f7ae7f8b26ee91bd7888549f4f5aa91858e8ed45566cd3e1169c1cea",
+        "checked": 3,
+        "receipt_sha256": "57900ae1dce4495b7d6996ec0e42e781ece7d12282ed2b831f2a00669202ee90"
+      },
+      "reviewer": "Independent Claude Opus 5.5"
+    }
+  },
+  "catalogue_version": "2026-12-05.prescription-identities.1",
+  "coverage": {
+    "classified": 412,
+    "inventory_sha256": "b65be815fc2ca7872d54177dc590ad00b2ac8e7c5657630748d6d798b864dbb6",
+    "total": 515,
+    "unclassified": 103
+  },
+  "format": "saiko.catalogue.classes.tripsit.v1",
+  "label_map": {
+    "cannabinoid": "cannabinoids",
+    "deliriant": "deliriants",
+    "depressant": "depressants",
+    "dissociative": "dissociatives",
+    "empathogen": "entactogens",
+    "eugeroic": "eugeroics",
+    "hallucinogen": "hallucinogens",
+    "nootropic": "nootropics",
+    "oneirogen": "oneirogens",
+    "opioid": "opioids",
+    "psychedelic": "psychedelics",
+    "stimulant": "stimulants"
+  },
+  "precedence": [
+    "entactogens",
+    "psychedelics",
+    "dissociatives",
+    "deliriants",
+    "opioids",
+    "cannabinoids",
+    "stimulants",
+    "depressants",
+    "eugeroics",
+    "nootropics",
+    "oneirogens",
+    "hallucinogens",
+    "medicines"
+  ],
+  "second_pass": {
+    "assigned": 116,
+    "audit_sha256": "04a520ec41bed454a55359bc72971e6da36f0699f686b6d742b6776f90da1957",
+    "checked": 228,
+    "remaining_by_reason": {
+      "class-applicability-hold": 2,
+      "identity-hold": 4,
+      "inactive-source-record": 4,
+      "no-exact-tripsit-record": 94,
+      "no-mapped-tripsit-category": 8
+    },
+    "reviews": [
+      {
+        "batch_sha256": "b85bcf8f66768b539439abec355080f6742cd49f854817469926ca94cf9a6bcc",
+        "checked": 56,
+        "receipt_sha256": "79f419103d9c762438710a1e9052b76419db4c94661843c6575a1fcac72a4f01",
+        "reviewer": "Independent Claude Opus 5.5"
+      },
+      {
+        "batch_sha256": "94690ccab1d180dc713e9840d4898f6a3f43bbc8bec348509a6a5a5070de8d15",
+        "checked": 56,
+        "receipt_sha256": "acd9cae5f0ab8b22bb0b6c6e1498dbf2d68b7548c2fc6fd897c47ec918c43f1b",
+        "reviewer": "Independent Claude Opus 5.5"
+      },
+      {
+        "batch_sha256": "0db8cce7da10f4a4bb9f43cee59e2e402ac8f0bc578bfbfa4ef126b9e90c7972",
+        "checked": 4,
+        "receipt_sha256": "80cc983f4fa15ec13d95acb35963efbd1fa2111724069ebcb00eadc53d3e0c50",
+        "reviewer": "Independent Claude Opus 5.5"
+      }
+    ]
+  },
+  "secondary_evidence": [
+    {
+      "category_evidence": [
+        {
+          "locator": "#/cannabis/categories/2",
+          "original_class": "psychedelic",
+          "provider": "tripsit",
+          "source_id": "cannabis",
+          "url": "https://drugs.tripsit.me/cannabis",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/cannabis/categories/1",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "cannabis",
+          "url": "https://drugs.tripsit.me/cannabis",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/cannabis/categories/0",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "cannabis",
+          "url": "https://drugs.tripsit.me/cannabis",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "identity": {
+        "kind": "published-drug-record",
+        "locator": "#/claims/89/substances/0",
+        "path": "App/Saiko/Resources/tripsit-index.json",
+        "sha256": "aaf5c32826ff4a2d67d23339f549cf3f6c4216588fd9e8196a2283b78520bedf"
+      },
+      "review": "reviewed",
+      "source_categories": [
+        "depressant",
+        "stimulant",
+        "psychedelic",
+        "habit-forming",
+        "common"
+      ],
+      "source_id": "cannabis",
+      "substance_id": "pw-cannabis"
+    }
+  ],
+  "source": {
+    "adaptation": "Selected category tags by exact identity, mapped tags to the approved browse keys and applied class precedence.",
+    "id": "tripsit",
+    "licence": {
+      "credit": "TripSit",
+      "id": "LicenseRef-TripSit-NonCommercial",
+      "source": "https://wiki.tripsit.me/wiki/Drug_combinations#Use_.26_Attribution",
+      "terms": "Non-commercial use only. Credit TripSit and link back wherever shown. Only a quick overview and reference; individual research is necessary before making a decision. Keep upstream data unchanged. No endorsement. Not relicensed under GPL.",
+      "url": "https://combo.tripsit.me/"
+    },
+    "retrieved_at": "2026-10-28T21:52:38.586978+00:00",
+    "revision": "83670cb6bc8863615fcb9be081c87f061b42dea4",
+    "snapshot_sha256": "0ba8d7254220f8bf4e24722012b2404460b4756131a0314f223fef62d6505114",
+    "url": "https://raw.githubusercontent.com/TripSit/drugs/83670cb6bc8863615fcb9be081c87f061b42dea4/drugs.json"
+  },
+  "version": "2026-12-05.catalogue-classes-tripsit.2"
+}
