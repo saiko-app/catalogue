@@ -1532,53 +1532,6 @@
     },
     {
       "class_id": "psychedelics",
-      "display_name": "Cannabis",
-      "evidence": {
-        "locator": "#/cannabis/categories/2",
-        "original_class": "psychedelic",
-        "provider": "tripsit",
-        "source_id": "cannabis",
-        "url": "https://drugs.tripsit.me/cannabis",
-        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
-      },
-      "identity": {
-        "kind": "published-drug-record",
-        "locator": "#/claims/89/substances/0",
-        "path": "App/Saiko/Resources/tripsit-index.json",
-        "sha256": "aaf5c32826ff4a2d67d23339f549cf3f6c4216588fd9e8196a2283b78520bedf"
-      },
-      "other_labels": [
-        {
-          "locator": "#/cannabis/categories/1",
-          "original_class": "stimulant",
-          "provider": "tripsit",
-          "source_id": "cannabis",
-          "url": "https://drugs.tripsit.me/cannabis",
-          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
-        },
-        {
-          "locator": "#/cannabis/categories/0",
-          "original_class": "depressant",
-          "provider": "tripsit",
-          "source_id": "cannabis",
-          "url": "https://drugs.tripsit.me/cannabis",
-          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
-        }
-      ],
-      "review": "reviewed",
-      "rule": "source-precedence",
-      "source_categories": [
-        "depressant",
-        "stimulant",
-        "psychedelic",
-        "habit-forming",
-        "common"
-      ],
-      "source_id": "cannabis",
-      "substance_id": "pw-cannabis"
-    },
-    {
-      "class_id": "psychedelics",
       "display_name": "Changa",
       "evidence": {
         "locator": "#/changa/categories/0",
@@ -3572,14 +3525,37 @@
       "substance_id": "ref-kyijlddxqwbngx-uhfffaoysa-n"
     }
   ],
-  "base_sha256": "0bda80609a90835f0cfcfa17abb9950ed48bc4d81087a255e526057a34da04c5",
-  "base_version": "2026-12-05.catalogue-classes.1",
+  "base_sha256": "3b79db66020035338ac025190a8f248db5c6a0d71a3eaa8b0c5dbb27e1cec97c",
+  "base_version": "2026-12-05.catalogue-classes.2",
+  "cannabinoid_revision": {
+    "previous_supplement_sha256": "599677794b45ee5b952efebffac2833b755e7a51c56c5dc108ed1f9ca7bf4c37",
+    "remaining_by_reason": {
+      "class-applicability-hold": 2,
+      "identity-hold": 4,
+      "inactive-source-record": 4,
+      "no-exact-tripsit-record": 87,
+      "no-mapped-tripsit-category": 6
+    },
+    "review": {
+      "checked": 10,
+      "initial": {
+        "candidate_sha256": "c9f1a7a4eef194996ca27f839f3f37f970a6e3b6c5114b7bdc27027b4594b641",
+        "receipt_sha256": "0c8da778bd165741c08dd61e94e10cf5a9011f2020dd498a3481b80941485766"
+      },
+      "recheck": {
+        "candidate_sha256": "36487986f7ae7f8b26ee91bd7888549f4f5aa91858e8ed45566cd3e1169c1cea",
+        "checked": 3,
+        "receipt_sha256": "57900ae1dce4495b7d6996ec0e42e781ece7d12282ed2b831f2a00669202ee90"
+      },
+      "reviewer": "Independent Claude Opus 5.5"
+    }
+  },
   "catalogue_version": "2026-12-05.prescription-identities.1",
   "coverage": {
-    "classified": 403,
+    "classified": 412,
     "inventory_sha256": "b65be815fc2ca7872d54177dc590ad00b2ac8e7c5657630748d6d798b864dbb6",
     "total": 515,
-    "unclassified": 112
+    "unclassified": 103
   },
   "format": "saiko.catalogue.classes.tripsit.v1",
   "label_map": {
@@ -3643,6 +3619,52 @@
       }
     ]
   },
+  "secondary_evidence": [
+    {
+      "category_evidence": [
+        {
+          "locator": "#/cannabis/categories/2",
+          "original_class": "psychedelic",
+          "provider": "tripsit",
+          "source_id": "cannabis",
+          "url": "https://drugs.tripsit.me/cannabis",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/cannabis/categories/1",
+          "original_class": "stimulant",
+          "provider": "tripsit",
+          "source_id": "cannabis",
+          "url": "https://drugs.tripsit.me/cannabis",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        },
+        {
+          "locator": "#/cannabis/categories/0",
+          "original_class": "depressant",
+          "provider": "tripsit",
+          "source_id": "cannabis",
+          "url": "https://drugs.tripsit.me/cannabis",
+          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
+        }
+      ],
+      "identity": {
+        "kind": "published-drug-record",
+        "locator": "#/claims/89/substances/0",
+        "path": "App/Saiko/Resources/tripsit-index.json",
+        "sha256": "aaf5c32826ff4a2d67d23339f549cf3f6c4216588fd9e8196a2283b78520bedf"
+      },
+      "review": "reviewed",
+      "source_categories": [
+        "depressant",
+        "stimulant",
+        "psychedelic",
+        "habit-forming",
+        "common"
+      ],
+      "source_id": "cannabis",
+      "substance_id": "pw-cannabis"
+    }
+  ],
   "source": {
     "adaptation": "Selected category tags by exact identity, mapped tags to the approved browse keys and applied class precedence.",
     "id": "tripsit",
@@ -3658,5 +3680,5 @@
     "snapshot_sha256": "0ba8d7254220f8bf4e24722012b2404460b4756131a0314f223fef62d6505114",
     "url": "https://raw.githubusercontent.com/TripSit/drugs/83670cb6bc8863615fcb9be081c87f061b42dea4/drugs.json"
   },
-  "version": "2026-12-05.catalogue-classes-tripsit.1"
+  "version": "2026-12-05.catalogue-classes-tripsit.2"
 }

@@ -1,6 +1,6 @@
 {
   "format": "saiko.catalogue.classes.v1",
-  "version": "2026-12-05.catalogue-classes.1",
+  "version": "2026-12-05.catalogue-classes.2",
   "catalogue_version": "2026-12-05.prescription-identities.1",
   "baseline": {
     "release": "catalogue-1",
@@ -9,8 +9,8 @@
   },
   "coverage": {
     "total": 515,
-    "classified": 287,
-    "unclassified": 228,
+    "classified": 297,
+    "unclassified": 218,
     "inventory_sha256": "b65be815fc2ca7872d54177dc590ad00b2ac8e7c5657630748d6d798b864dbb6"
   },
   "classes": {
@@ -41,7 +41,18 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "terms_url": "https://www.ebi.ac.uk/chebi/about#licensing",
-      "adaptation": "Selected cited ingredient roles and grouped them under the medicines browse heading."
+      "adaptation": "Mapped cited ingredient roles and ontology classes to the approved browse groups."
+    },
+    "fda": {
+      "publisher": "U.S. Food and Drug Administration",
+      "license": "Public-domain U.S. government factual information",
+      "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+      "adaptation": "Used agency category and plant identity facts to assign browse groups."
+    },
+    "primary-literature": {
+      "publisher": "The authors credited on each record",
+      "license": "Citations and normalized class facts. Underlying publications retain their own rights.",
+      "adaptation": "Selected class facts with an exact record locator and retained authorship and a link."
     }
   },
   "pilot_review": "https://github.com/saiko-app/catalogue/pull/9#issuecomment-7441683025",
@@ -128,6 +139,22 @@
       "reviewer_model": "claude-opus-5-5"
     }
   ],
+  "cannabinoid_revision": {
+    "review": {
+      "reviewer": "Independent Claude Opus 5.5",
+      "checked": 10,
+      "initial": {
+        "candidate_sha256": "c9f1a7a4eef194996ca27f839f3f37f970a6e3b6c5114b7bdc27027b4594b641",
+        "receipt_sha256": "0c8da778bd165741c08dd61e94e10cf5a9011f2020dd498a3481b80941485766"
+      },
+      "recheck": {
+        "checked": 3,
+        "candidate_sha256": "36487986f7ae7f8b26ee91bd7888549f4f5aa91858e8ed45566cd3e1169c1cea",
+        "receipt_sha256": "57900ae1dce4495b7d6996ec0e42e781ece7d12282ed2b831f2a00669202ee90"
+      }
+    },
+    "previous_base_sha256": "0bda80609a90835f0cfcfa17abb9950ed48bc4d81087a255e526057a34da04c5"
+  },
   "assignments": [
     {"substance_id":"pw-1-4-butanediol","display_name":"1,4-Butanediol","class_id":"depressants","rule":"single-source-class","review":"reviewed","evidence":{"provider":"psychonautwiki","source_id":"pw-1-4-butanediol","url":"https://psychonautwiki.org/wiki/1%2C4-Butanediol","version":"Retrieved 2026-10-28T21:33:37.953208+00:00; response SHA-256 f74f3a2dce2915223e12ee495730c8c3d255ec319ed4bd2663d9071c531a1db4; matched wiki revision unknown","claim_id":"pw-1-4-butanediol-class-psychoactive-0","locator":"raw/page-0000.json#/data/substances/9/class/psychoactive/0","original_class":"Depressant"},"other_labels":[]},
     {"substance_id":"pw-1b-lsd","display_name":"1B-LSD","class_id":"psychedelics","rule":"single-source-class","review":"reviewed","evidence":{"provider":"psychonautwiki","source_id":"pw-1b-lsd","url":"https://psychonautwiki.org/wiki/1B-LSD","version":"Retrieved 2026-10-28T21:33:37.953208+00:00; response SHA-256 f74f3a2dce2915223e12ee495730c8c3d255ec319ed4bd2663d9071c531a1db4; matched wiki revision unknown","claim_id":"pw-1b-lsd-class-psychoactive-0","locator":"raw/page-0000.json#/data/substances/4/class/psychoactive/0","original_class":"Psychedelic"},"other_labels":[]},
@@ -415,6 +442,16 @@
     {"substance_id":"pw-zolpidem","display_name":"Zolpidem","class_id":"depressants","rule":"source-precedence","review":"reviewed","evidence":{"provider":"psychonautwiki","source_id":"pw-zolpidem","url":"https://psychonautwiki.org/wiki/Zolpidem","version":"Retrieved 2026-10-28T21:33:54.785450+00:00; response SHA-256 87e256df1b210a651f272149368941309bbfc7a227dd26ff798f9953d1d63ad8; matched wiki revision unknown","claim_id":"pw-zolpidem-class-psychoactive-1","locator":"raw/page-0350.json#/data/substances/20/class/psychoactive/1","original_class":"Depressant"},"other_labels":[{"provider":"psychonautwiki","source_id":"pw-zolpidem","url":"https://psychonautwiki.org/wiki/Zolpidem","version":"Retrieved 2026-10-28T21:33:54.785450+00:00; response SHA-256 87e256df1b210a651f272149368941309bbfc7a227dd26ff798f9953d1d63ad8; matched wiki revision unknown","claim_id":"pw-zolpidem-class-psychoactive-0","locator":"raw/page-0350.json#/data/substances/20/class/psychoactive/0","original_class":"Hallucinogens"}]},
     {"substance_id":"pw-zopiclone","display_name":"Zopiclone","class_id":"depressants","rule":"source-precedence","review":"reviewed","evidence":{"provider":"psychonautwiki","source_id":"pw-zopiclone","url":"https://psychonautwiki.org/wiki/Zopiclone","version":"Retrieved 2026-10-28T21:33:54.785450+00:00; response SHA-256 87e256df1b210a651f272149368941309bbfc7a227dd26ff798f9953d1d63ad8; matched wiki revision unknown","claim_id":"pw-zopiclone-class-psychoactive-1","locator":"raw/page-0350.json#/data/substances/19/class/psychoactive/1","original_class":"Depressant"},"other_labels":[{"provider":"psychonautwiki","source_id":"pw-zopiclone","url":"https://psychonautwiki.org/wiki/Zopiclone","version":"Retrieved 2026-10-28T21:33:54.785450+00:00; response SHA-256 87e256df1b210a651f272149368941309bbfc7a227dd26ff798f9953d1d63ad8; matched wiki revision unknown","claim_id":"pw-zopiclone-class-psychoactive-0","locator":"raw/page-0350.json#/data/substances/19/class/psychoactive/0","original_class":"Hallucinogens"}]},
     {"substance_id":"ref-krmdcwkbezimab-uhfffaoysa-n","display_name":"Amitriptyline","class_id":"medicines","rule":"cited-medicine-role","review":"reviewed","evidence":{"provider":"chebi","source_id":"chebi:2666","url":"https://www.ebi.ac.uk/chebi/CHEBI:2666","source_record":"https://www.ebi.ac.uk/chebi/backend/api/public/compound/2666/","version":"2022-10-12T16:30:54Z","retrieved":"2026-12-05","sha256":"dfaa31e4195c0417fbafa25b3d4b2f4122b3c0c6ac50d7e6508c2835481fc701","locator":"#/ontology_relations/outgoing_relations/4","original_class":"antidepressant"},"other_labels":[{"provider":"chebi","source_id":"chebi:2666","url":"https://www.ebi.ac.uk/chebi/CHEBI:2666","source_record":"https://www.ebi.ac.uk/chebi/backend/api/public/compound/2666/","version":"2022-10-12T16:30:54Z","retrieved":"2026-12-05","sha256":"dfaa31e4195c0417fbafa25b3d4b2f4122b3c0c6ac50d7e6508c2835481fc701","locator":"#/ontology_relations/outgoing_relations/1","original_class":"antipsychotic agent"}]},
-    {"substance_id":"ref-vgkdlmbjgbxtgi-sjcjkpomsa-n","display_name":"Sertraline","class_id":"medicines","rule":"cited-medicine-role","review":"reviewed","evidence":{"provider":"chebi","source_id":"chebi:9123","url":"https://www.ebi.ac.uk/chebi/CHEBI:9123","source_record":"https://www.ebi.ac.uk/chebi/backend/api/public/compound/9123/","version":"2017-02-22T20:32:53Z","retrieved":"2026-12-05","sha256":"5b08c57f2c483b1ef1c1b6fb505eef370b8cbc07548ba13af11595e668ba1dc1","locator":"#/ontology_relations/outgoing_relations/1","original_class":"antidepressant"},"other_labels":[]}
+    {"substance_id":"ref-vgkdlmbjgbxtgi-sjcjkpomsa-n","display_name":"Sertraline","class_id":"medicines","rule":"cited-medicine-role","review":"reviewed","evidence":{"provider":"chebi","source_id":"chebi:9123","url":"https://www.ebi.ac.uk/chebi/CHEBI:9123","source_record":"https://www.ebi.ac.uk/chebi/backend/api/public/compound/9123/","version":"2017-02-22T20:32:53Z","retrieved":"2026-12-05","sha256":"5b08c57f2c483b1ef1c1b6fb505eef370b8cbc07548ba13af11595e668ba1dc1","locator":"#/ontology_relations/outgoing_relations/1","original_class":"antidepressant"},"other_labels":[]},
+    {"class_id":"cannabinoids","display_name":"Cannabis","evidence":{"locator":"CANNABIS bold heading, first bullet describing cannabinoids in Cannabis sativa L.","original_class":"cannabinoids","provider":"fda","snapshot":{"retrieved_at":"2026-12-05T17:19:52+00:00","sha256":"def57939c8b30c626bd80d64c248c1f653eda8c481e3ba7ef1a1a4b1a6ac4082","url":"https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process"},"source_id":"FDA:fda-and-cannabis-research-and-drug-approval-process","url":"https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process","version":"2023-02-24"},"other_labels":[],"rule":"cannabinoid-containing-cannabis-plant","substance_id":"pw-cannabis","review":"reviewed"},
+    {"class_id":"cannabinoids","display_name":"Tetrahydrocannabinol","evidence":{"locator":"#/ontology_relations/outgoing_relations/19/final_name","original_class":"phytocannabinoid","provider":"chebi","snapshot":{"retrieved_at":"2026-12-05T17:19:52+00:00","sha256":"db898a90318d548ba4603b28beb218cb9877fd01514a97b4d4f5712eac505a33","url":"https://www.ebi.ac.uk/chebi/backend/api/public/compound/66964/"},"source_id":"CHEBI:66964","url":"https://www.ebi.ac.uk/chebi/CHEBI:66964","version":"2017-02-22T20:34:12Z"},"other_labels":[],"rule":"sourced-cannabinoid-class","substance_id":"pw-tetrahydrocannabinol","review":"reviewed"},
+    {"class_id":"cannabinoids","display_name":"Δ-8-Tetrahydrocannabinol","evidence":{"locator":"Introductory paragraph identifying delta-8 THC as a cannabinoid","original_class":"cannabinoid","provider":"fda","snapshot":{"retrieved_at":"2026-12-05T17:20:54+00:00","sha256":"f2f1324a168c32caee86f93360470bf35b01ae2c752afd993ed53cfe183e0b87","url":"https://www.fda.gov/consumers/consumer-updates/5-things-know-about-delta-8-tetrahydrocannabinol-delta-8-thc"},"source_id":"FDA:5-things-know-about-delta-8-tetrahydrocannabinol-delta-8-thc","url":"https://www.fda.gov/consumers/consumer-updates/5-things-know-about-delta-8-tetrahydrocannabinol-delta-8-thc","version":"2022-05-04"},"other_labels":[],"rule":"sourced-cannabinoid-class","substance_id":"pw-8-tetrahydrocannabinol","review":"reviewed"},
+    {"class_id":"cannabinoids","display_name":"Δ-10-Tetrahydrocannabinol","evidence":{"credit":"Ciolino et al.","locator":"Introduction, paragraph beginning 'The cannabinoids discussed in this work will include' (Δ10-THC stereoisomers)","original_class":"cannabinoid","provider":"primary-literature","snapshot":{"retrieved_at":"2026-12-05T17:20:43+00:00","sha256":"aa6c486db1fb213d1ff6a891bb678f8b986618120a8c853eebc77a0d55e89b23","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8499677/fullTextXML"},"source_id":"doi:10.3389/fchem.2021.746479","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8499677/","version":"10.3389/fchem.2021.746479"},"other_labels":[],"rule":"sourced-cannabinoid-class","substance_id":"pw-10-tetrahydrocannabinol","review":"reviewed"},
+    {"class_id":"cannabinoids","display_name":"Δ-11-Tetrahydrocannabinol","evidence":{"credit":"Ciolino et al.","identity_reference":{"locator":"Synonyms and Mappings, DELTA.11-TETRAHYDROCANNABINOL","snapshot":{"retrieved_at":"2026-12-05T17:20:18+00:00","sha256":"58f1a7fb6fd345dab574dceeb14a65e235bd601442c879327474fab80758ec9d","url":"https://precision.fda.gov/uniisearch/srs/unii/4D04V28WF1"},"url":"https://precision.fda.gov/uniisearch/srs/unii/4D04V28WF1"},"locator":"Introduction, paragraph beginning 'The cannabinoids discussed in this work will include' (exo-THC)","original_class":"cannabinoid","provider":"primary-literature","snapshot":{"retrieved_at":"2026-12-05T17:20:43+00:00","sha256":"aa6c486db1fb213d1ff6a891bb678f8b986618120a8c853eebc77a0d55e89b23","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8499677/fullTextXML"},"source_id":"doi:10.3389/fchem.2021.746479","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8499677/","version":"10.3389/fchem.2021.746479"},"other_labels":[],"rule":"sourced-cannabinoid-class","substance_id":"pw-11-tetrahydrocannabinol","review":"reviewed"},
+    {"class_id":"cannabinoids","display_name":"Tetrahydrocannabiphorol","evidence":{"credit":"Citti et al.","locator":"Title and Abstract (Δ9-tetrahydrocannabiphorol)","original_class":"phytocannabinoid","provider":"primary-literature","snapshot":{"retrieved_at":"2026-12-05T17:20:28+00:00","sha256":"e73e8581fd877f1290ba4589230ffc9505698f30f9b07a138a2fcdfcaa08ecc9","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6937300/fullTextXML"},"source_id":"doi:10.1038/s41598-019-56785-1","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6937300/","version":"10.1038/s41598-019-56785-1"},"other_labels":[],"rule":"sourced-cannabinoid-class","substance_id":"pw-tetrahydrocannabiphorol","review":"reviewed"},
+    {"class_id":"cannabinoids","display_name":"Tetrahydrocannabihexol","evidence":{"credit":"Linciano et al.","locator":"Abstract (Δ9-tetrahydrocannabihexol)","original_class":"phytocannabinoid","provider":"primary-literature","snapshot":{"retrieved_at":"2026-12-05T17:20:23+00:00","sha256":"06744e7d4b8e4c635234e7414055892944b74dbde0332ee0558956bf5ebd6b4e","url":"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33328530%20AND%20SRC:MED&resultType=core&format=json"},"source_id":"doi:10.1038/s41598-020-79042-2","url":"https://pubmed.ncbi.nlm.nih.gov/33328530/","version":"10.1038/s41598-020-79042-2"},"other_labels":[],"rule":"sourced-cannabinoid-class","substance_id":"pw-tetrahydrocannabihexol","review":"reviewed"},
+    {"class_id":"cannabinoids","display_name":"Tetrahydrocannabutol","evidence":{"credit":"Linciano et al.","locator":"Article title (Δ9-tetrahydrocannabutol)","original_class":"cannabinoid","provider":"primary-literature","snapshot":{"retrieved_at":"2026-12-05T17:21:13+00:00","sha256":"8541104af6bcfe4fe0fdcdf0380450efe810f46549e222a6279b5c47d8f35b8b","url":"https://api.crossref.org/works/10.1021/acs.jnatprod.9b00876"},"source_id":"doi:10.1021/acs.jnatprod.9b00876","url":"https://pubs.acs.org/doi/abs/10.1021/acs.jnatprod.9b00876","version":"10.1021/acs.jnatprod.9b00876"},"other_labels":[],"rule":"sourced-cannabinoid-class","substance_id":"pw-tetrahydrocannabutol","review":"reviewed"},
+    {"class_id":"cannabinoids","display_name":"AB-CHMINACA","evidence":{"credit":"Sachdev et al.","locator":"Table 1, AB-CHMINACA row","original_class":"synthetic cannabinoid receptor agonist","provider":"primary-literature","snapshot":{"retrieved_at":"2026-12-05T17:20:54+00:00","sha256":"df6f45b546abe2500591c5d9b06eaacb23a8de62917cf038e64206efc36ebeb6","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6965679/"},"source_id":"doi:10.1111/bph.14829","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6965679/","version":"10.1111/bph.14829"},"other_labels":[],"rule":"sourced-cannabinoid-class","substance_id":"ref-kjnzieglnlcwtq-krwdzbqosa-n","review":"reviewed"},
+    {"class_id":"cannabinoids","display_name":"AM-2201","evidence":{"credit":"Sachdev et al.","locator":"Table 1, AM-2201 row","original_class":"synthetic cannabinoid receptor agonist","provider":"primary-literature","snapshot":{"retrieved_at":"2026-12-05T17:20:54+00:00","sha256":"df6f45b546abe2500591c5d9b06eaacb23a8de62917cf038e64206efc36ebeb6","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6965679/"},"source_id":"doi:10.1111/bph.14829","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6965679/","version":"10.1111/bph.14829"},"other_labels":[],"rule":"sourced-cannabinoid-class","substance_id":"ref-alqfagfpqcbped-uhfffaoysa-n","review":"reviewed"}
   ]
 }

@@ -4,7 +4,6 @@ This selection is based on familiarity and catalogue coverage. It uses no journa
 
 | Entry | Why it remains unclassified |
 | --- | --- |
-| Tetrahydrocannabinol | The frozen TripSit snapshot lists THC under Cannabis. The plant record does not identify this compound. |
 | Cocaine | Existing identity hold. The disputed Coca association still blocks classification. |
 | Paracetamol | Approved ingredient identity only. The pass had no eligible class citation. |
 | Levothyroxine | Approved ingredient identity only. The pass had no eligible class citation. |
@@ -12,9 +11,6 @@ This selection is based on familiarity and catalogue coverage. It uses no journa
 | Poppers | Broad material entry. The pass had no exact eligible record for the group. |
 | Salvia divinorum | TripSit Salvia lacks a confirmed species-level mapping to this record. |
 | Psilocybe cubensis | TripSit mushrooms covers a broader material. Its combination mapping does not resolve this species entry. |
-| Δ-8-Tetrahydrocannabinol | The Cannabis record supplies no category for this separate isomer. |
-| Δ-10-Tetrahydrocannabinol | The Cannabis record supplies no category for this separate isomer. |
-| Δ-11-Tetrahydrocannabinol | The Cannabis record supplies no category for this separate isomer. |
 | Amanita muscaria | No eligible class field attached to this species ID. |
 | Buspirone | No eligible class field attached to this medicine ID. |
 | Trihexyphenidyl | No eligible class field attached to this medicine ID. |
@@ -29,8 +25,12 @@ This selection is based on familiarity and catalogue coverage. It uses no journa
 | Coca | No eligible class field for the plant material. The Cocaine record does not resolve it. |
 | Cocoa | No eligible class field for the material. The pass did not inherit classes from constituents. |
 | 1,3-Butanediol | Existing identity hold. The frozen source record carries DMT information. |
-| Tetrahydrocannabiphorol | No eligible class field for this compound. The Cannabis record is scoped to the plant. |
-| AB-CHMINACA | Exact TripSit record has no tag covered by the approved label map. |
-| AM-2201 | Exact TripSit record has no tag covered by the approved label map. |
 | Etodesnitazene | Exact TripSit record has no mapped category. The separate interaction membership review is outside this pass. |
 | Glaucine | Existing source conflict. The TripSit opioid label is held for review. |
+| Rilmazolam | No eligible class field attached to this exact compound ID. |
+| Perazine | No eligible class field attached to this medicine ID. |
+| Methylhexanamine | The pass had no reviewed identity mapping to an eligible TripSit record. |
+| Cathinone | No eligible class field attached to this exact compound ID. |
+| DMXE | TripSit DXME did not have a reviewed identity mapping to this ID. |
+| N-Desethylisotonitazene | The separately reviewed interaction membership does not supply a source for this browse pass. |
+| 4-BMC | No eligible class field attached to this exact compound ID. |

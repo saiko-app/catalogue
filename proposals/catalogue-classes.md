@@ -18,7 +18,7 @@ When several eligible source labels map to these groups, choose the first applic
 
 The catalogue class notes credit [PsychonautWiki contributors](https://psychonautwiki.org/wiki/Copyrights) and retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each row pins the original class field and frozen record. The original wiki revision is unknown where the release source records it as unknown. Ingredient role evidence credits [ChEBI, EMBL-EBI and contributors](https://www.ebi.ac.uk/chebi/about#licensing) under CC BY 4.0.
 
-## Reviewed coverage
+## Reviewed first-pass coverage
 
 The [versioned lookup source](catalogue-classes-reviewed-2026-12-05.json) covers the 511 composed catalogue IDs and the four approved prescription identities, for 515 total. The nine independent Opus 5.5 reviews checked all 507 rows outside the coordinator's pilot. The receipt digest for each review and the digest of the exact reviewed batch are in the data file.
 
@@ -46,11 +46,10 @@ Validate that each assignment uses a currently present substance ID and a define
 
 ## TripSit second pass
 
-The [separate reviewed TripSit data](catalogue-classes-tripsit-2026-12-05.json)
-covers 116 of the 228 previously unclassified IDs, for a combined **403
-classified and 112 unclassified** across 515 IDs. Three independent Opus 5.5
-reviews checked all 116 new assignments. The data records each review's batch
-digest, receipt digest and count. The first-pass data stays byte-identical.
+The [original reviewed TripSit pass](https://github.com/saiko-app/catalogue/blob/f6909c49f672c2bb08f4b5c3004e2e01a693c554/proposals/catalogue-classes-tripsit-2026-12-05.json)
+checked 116 assignments in three independent Opus 5.5 reviews. The
+[current TripSit file](catalogue-classes-tripsit-2026-12-05.json) retains 115
+assignments and carries the Cannabis category tags as secondary evidence.
 Dextromethorphan was already in Dissociatives. Sertraline and amitriptyline were
 already in Medicines with exact ChEBI role citations.
 
@@ -63,20 +62,35 @@ locators. TripSit's `empathogen` tag maps to Entactogens. The same precedence
 selects one class. Source flags such as `tentative` are retained, and
 `inactive` records are excluded. Review covers browse placement and lineage.
 
-**Cannabis** goes under Psychedelics with this precedence. TripSit tags the
-plant psychedelic, stimulant and depressant. Its use of THC as a search alias
-does not establish the identity or class of Tetrahydrocannabinol. The latter
-remains unclassified, as do cocaine and the other identity holds. The draft
-keeps this result for the coordinator to review before Classes ships.
+## Cannabinoid review
+
+A cited cannabinoid class in the base takes priority over TripSit fallback tags.
+The coordinator placed **Cannabis** under **Cannabinoids** based on the FDA's
+description of the plant as a source of cannabinoids. TripSit's plant tags are
+retained as secondary evidence only. ChEBI's phytocannabinoid classification
+supports the distinct **THC** entry. FDA and primary analytical literature
+support the Δ8, Δ10 and Δ11 entries. The literature also supports THCB, THCH,
+THCP, AB-CHMINACA and AM-2201 under their own reviewed IDs. Only the ten changed
+entries were sent for independent review. These assignments specify browse
+classes at the existing identity scope. [FDA plant source](https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process)
+· [ChEBI THC source](https://www.ebi.ac.uk/chebi/CHEBI:66964)
+
+CBD and nine synthetic cannabinoids already had reviewed classes and keep
+their assignments. HHC has no ID in the staged composition. The generic
+Cannabinoid and Synthetic cannabinoid pages have no substance assignment.
+The identity and applicability holds remain in effect.
+
+The updated base covers **297 classified and 218 unclassified**. With the
+TripSit file, the combined coverage is **412 classified and 103 unclassified**.
 
 | Why the ID remains unclassified | IDs |
 | --- | ---: |
-| No eligible exact TripSit drug record | 94 |
-| No category in the approved class vocabulary | 8 |
+| No eligible exact class source | 87 |
+| No category in the approved class vocabulary | 6 |
 | Inactive TripSit record | 4 |
 | Existing identity hold | 4 |
 | Existing class applicability hold | 2 |
-| Total | 112 |
+| Total | 103 |
 
 See [30 remaining entries and their reasons](catalogue-classes-remaining-gaps.md).
 
@@ -85,6 +99,7 @@ Data by **[TripSit](https://combo.tripsit.me/)** under its
 This information is only a quick overview and reference. Do your own research
 before making a decision. Saiko selects and normalizes category tags for
 browsing. Keep this data separately removable and carry the credit, backlink
-and notice wherever a TripSit class is shown. Apply the supplement only where
-the matching base lookup has no assignment. Omitting it restores the
-first-pass coverage of 287 classified and 228 unclassified.
+and notice wherever TripSit evidence is shown. Apply the supplement's class
+assignments only where the matching base lookup has no assignment. Secondary
+evidence carries original source tags and supplies no class key. Omitting the
+TripSit data leaves 297 classified and 218 unclassified.
