@@ -11,18 +11,23 @@ lookup files from catalogue #9 at its merge commit.
 | Source pass | IDs reviewed | Proposed classes | Still unclassified in that pass |
 | --- | ---: | ---: | ---: |
 | ChEBI, EMBL-EBI and contributors | 30 | 2 | 28 |
+| U.S. Food and Drug Administration | 5 | 1 | 4 |
 
 | Entry | Proposed class | Evidence |
 | --- | --- | --- |
 | Etodesnitazene | Opioids | [opioid analgesic](https://www.ebi.ac.uk/chebi/CHEBI:234368) |
 | Perazine | Medicines | [phenothiazine antipsychotic drug](https://www.ebi.ac.uk/chebi/CHEBI:59118) |
+| Methylhexanamine | Stimulants | [stimulant](https://www.fda.gov/media/152680/download#page=31) |
 
-The proposal supplies **2 new classes** for the selected 30. **28 remain unclassified.**
-After import, the combined lookup would cover **414 classified and 101 unclassified** across 515 IDs.
+The proposal supplies **3 new classes** for the selected 30. **27 remain unclassified.**
+After import, the combined lookup would cover **415 classified and 100 unclassified** across 515 IDs.
 
 Paracetamol, levothyroxine and trihexyphenidyl have source evidence for roles outside the
 current Medicines map. Buspirone and cathinone also need identity review at the
 catalogue record’s scope. All five existing holds in this list stay in effect.
+
+A `no-reviewed-exact-identity` result means the source candidate needs verification
+at the catalogue record’s scope before it can support a class.
 
 These assignments are for browsing. The authoring importer and any release need a
 separate handoff after coordinator review.

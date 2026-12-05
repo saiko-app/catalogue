@@ -621,15 +621,143 @@
         "publisher": "ChEBI, EMBL-EBI and contributors",
         "terms_url": "https://www.ebi.ac.uk/chebi/about#licensing"
       }
+    },
+    {
+      "coverage": {
+        "checked": 5,
+        "classified": 1,
+        "still_unclassified": 4
+      },
+      "review": {
+        "initial": {
+          "candidate_sha256": "4f7097e2a72d01d4999430c02cb75116c8ddbc5c209a5e619ea05a9673496d9f",
+          "checked": 5,
+          "receipt_sha256": "1e0bfe09f83ea5efa0ff094d707d13092d65e5b49aa3edc3a153aa4b3be9db17"
+        },
+        "recheck": {
+          "candidate_sha256": "9c26fc92a042f61ab7b84d1571d111a839d5dd407b4bae913deaea9983788c8e",
+          "checked": 2,
+          "receipt_sha256": "221d3af2786147e3827078fe97f2f78db8981696a552b22994454faf3938f336"
+        }
+      },
+      "rows": [
+        {
+          "class_id": "stimulants",
+          "display_name": "Methylhexanamine",
+          "evidence": {
+            "identity_reference": {
+              "inchikey": "YAHRDLICUYEDAU-UHFFFAOYSA-N",
+              "locator": "InChIKey and Synonyms and Mappings",
+              "snapshot": {
+                "file": "fda-dmaa-identity.html",
+                "retrieved_at": "2026-12-05T17:37:40+00:00",
+                "sha256": "a7bf669cb5e34719e87775b675709a0248da7ce1abf87706181a4239fdf902f1",
+                "url": "https://precision.fda.gov/uniisearch/srs/unii/X49C572YQO"
+              },
+              "url": "https://precision.fda.gov/uniisearch/srs/unii/X49C572YQO"
+            },
+            "locator": "Printed page 29, Case Study—DMAA: A Dangerous Ingredient, first paragraph",
+            "original_class": "stimulant",
+            "provider": "fda",
+            "snapshot": {
+              "file": "fda-dmaa-class.pdf",
+              "retrieved_at": "2026-12-05T17:37:41+00:00",
+              "sha256": "0ba31a85640a3a19c896dc018b6088fa8c003e1c5e22ef0ad1da8007a69142be",
+              "url": "https://www.fda.gov/media/152680/download"
+            },
+            "source_id": "FDA:Examining Dietary Supplements",
+            "url": "https://www.fda.gov/media/152680/download#page=31",
+            "version": "2021 edition"
+          },
+          "other_labels": [],
+          "review": "reviewed",
+          "rule": "exact-fda-class",
+          "substance_id": "ref-yahrdlicuyedau-uhfffaoysa-n"
+        },
+        {
+          "checked": [
+            {
+              "file": "fda-amanita.html",
+              "locator": "Constituent Update, first paragraph",
+              "retrieved_at": "2026-12-05T17:37:40+00:00",
+              "sha256": "9d89a8b47dddf2ed7f577e50a383b01f39205c29c501ffd8730e631da525ad30",
+              "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-alerts-industry-and-consumers-about-use-amanita-muscaria-or-its-constituents-food"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Amanita muscaria",
+          "note": "FDA describes the intended effects of foods containing the species or its constituents. This statement does not classify the exact species in the browse taxonomy.",
+          "reason": "no-eligible-fda-class",
+          "review": "reviewed",
+          "substance_id": "pw-amanita-muscaria"
+        },
+        {
+          "checked": [
+            {
+              "file": "fda-poppers.html",
+              "locator": "Purpose, first paragraph",
+              "retrieved_at": "2026-12-05T17:37:40+00:00",
+              "sha256": "d8c12b6a47238d59f37fe36bdd050c5f0b7a63d027991edf1d64255172b35ea2",
+              "url": "https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-consumers-not-purchase-or-use-nitrite-poppers"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Poppers",
+          "note": "The alert identifies a material group of nitrite products. There is no mapped class for that group.",
+          "reason": "no-eligible-fda-class",
+          "review": "reviewed",
+          "substance_id": "pw-poppers"
+        },
+        {
+          "checked": [
+            {
+              "file": "fda-paracetamol.html",
+              "locator": "Second body paragraph describing acetaminophen for pain and fever",
+              "retrieved_at": "2026-12-05T17:37:40+00:00",
+              "sha256": "b1974b26d158a02dc54da4805176bbb52599ddff823fa3be282fa0654392a0c1",
+              "url": "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Paracetamol",
+          "note": "Pain reliever and fever reducer fall outside the approved Medicines role map.",
+          "reason": "no-eligible-fda-class",
+          "review": "reviewed",
+          "substance_id": "ref-rzvajinkpmorjf-uhfffaoysa-n"
+        },
+        {
+          "checked": [
+            {
+              "file": "fda-thyroid.html",
+              "locator": "Types of Thyroid Hormone Replacement Treatments, second paragraph",
+              "retrieved_at": "2026-12-05T17:37:40+00:00",
+              "sha256": "f501425961c30162f13747c4fd4f7f664a1c0dea1a8378ed86cd88ad070af16c",
+              "url": "https://www.fda.gov/consumers/consumer-updates/older-therapies-arent-necessarily-better-thyroid-hormone-replacement"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Levothyroxine",
+          "note": "The reviewed thyroid replacement scope does not map to the approved Medicines roles.",
+          "reason": "no-eligible-fda-class",
+          "review": "reviewed",
+          "substance_id": "ref-xuiikfgfijcvmt-lbprgkrzsa-n"
+        }
+      ],
+      "source": {
+        "id": "fda",
+        "license": "Public-domain U.S. government factual information",
+        "publisher": "U.S. Food and Drug Administration",
+        "terms_url": "https://www.fda.gov/about-fda/about-website/website-policies"
+      }
     }
   ],
   "catalogue_version": "2026-12-05.prescription-identities.1",
   "coverage": {
-    "catalogue_classified_if_imported": 414,
-    "catalogue_unclassified_if_imported": 101,
+    "catalogue_classified_if_imported": 415,
+    "catalogue_unclassified_if_imported": 100,
     "focus_checked": 30,
-    "focus_remaining": 28,
-    "proposed_classifications": 2
+    "focus_remaining": 27,
+    "proposed_classifications": 3
   },
   "format": "saiko.catalogue.classes.gap-proposal.v1",
   "version": "2026-12-05.catalogue-class-gaps.1"
