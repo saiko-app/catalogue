@@ -1,0 +1,636 @@
+{
+  "baseline": {
+    "base_sha256": "3b79db66020035338ac025190a8f248db5c6a0d71a3eaa8b0c5dbb27e1cec97c",
+    "commit": "80eeed88d5ed59dae35b3fbc3dcd1f245aa4604e",
+    "tripsit_sha256": "43222d289262b7ea263c2f2fafd0c55783b10790b2bb6784e27b3920fb90ebf9"
+  },
+  "batches": [
+    {
+      "coverage": {
+        "checked": 30,
+        "classified": 2,
+        "still_unclassified": 28
+      },
+      "review": {
+        "initial": {
+          "candidate_sha256": "51b4f3ef9860b86bd0eff90b3e79858a51f71afba67cf88e47c82c14767e172d",
+          "checked": 30,
+          "receipt_sha256": "eb43adb85e1a802c99c1bd08c2e0354e28fef5e9f6d97dc2e62a2367a18fc2b9"
+        },
+        "recheck": {
+          "candidate_sha256": "c035815a4194eb5992a1b380ab96a84b62613d3f3b1b5d0287d727d5caa512a8",
+          "checked": 7,
+          "receipt_sha256": "f7eb71abbcf4a20392431304bb0830fa0c666dae0ef5d233e4313d4314821a84"
+        }
+      },
+      "rows": [
+        {
+          "class_id": null,
+          "display_name": "Cocaine",
+          "note": "Exact compound stays held due to the disputed Coca association.",
+          "reason": "preserved-hold",
+          "review": "reviewed",
+          "substance_id": "pw-cocaine"
+        },
+        {
+          "checked": [
+            {
+              "file": "chebi-46195.json",
+              "retrieved_at": "2026-12-05T17:33:22+00:00",
+              "sha256": "f253ce4b42b8baeea62eb8028741c4ce8f14e3ebe6e945a6ee4c7be2ba141d3c",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/46195/"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Paracetamol",
+          "note": "Analgesic and antipyretic roles fall outside this pass’s approved Medicines role map.",
+          "reason": "no-eligible-role",
+          "review": "reviewed",
+          "substance_id": "ref-rzvajinkpmorjf-uhfffaoysa-n"
+        },
+        {
+          "checked": [
+            {
+              "file": "chebi-18332.json",
+              "retrieved_at": "2026-12-05T17:33:22+00:00",
+              "sha256": "bdc15da6c2412f687946dffb36e56baaf2b89faaed6bd8261614924a9c0699a7",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/18332/"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Levothyroxine",
+          "note": "The exact L-thyroxine record has a thyroid hormone role, outside the approved Medicines role map. Its discordant antipsychotic and antithyroid roles were excluded.",
+          "reason": "no-eligible-role",
+          "review": "reviewed",
+          "substance_id": "ref-xuiikfgfijcvmt-lbprgkrzsa-n"
+        },
+        {
+          "checked": [
+            {
+              "file": "chebi-6504.json",
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "a0980bff7b109cf1aa73d1b1564998028aca34c8c86dd6f156da03e3f9628e1d",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/6504/"
+            },
+            {
+              "file": "chebi-64754.json",
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "57cb73e6affe83cbf6f62e384a68c8381ab2bc38e56f51f8be552529435da4da",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/64754/"
+            },
+            {
+              "file": "chebi-64735.json",
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "13a074352b4ffc6adeffe61216d89d6cbfe6ee18be27cbf666cb2c7ef1731436",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/64735/"
+            },
+            {
+              "file": "chebi-35478.json",
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "ca2c1b0ef2676d10a3f6e8780ccccd46305107ae391eada8eebcd0cd44fc6290",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/35478/"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Lithium (medication)",
+          "note": "The catalogue ID is a medication group. The retrieved role fields apply to particular salts or a hydrate, and do not establish an exact class for the whole entry.",
+          "reason": "no-eligible-role",
+          "review": "reviewed",
+          "substance_id": "interaction-lithium-medication"
+        },
+        {
+          "checked": [
+            {
+              "file": "query-empty-01.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "da26243de15153afa88b2d37103a5e9ed7969085fa69627b2d9879c06a2013a3",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=poppers&size=15"
+            },
+            {
+              "file": "query-empty-02.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "391f13e14d855bedca9a9c678d5a495bacf96f57e4910b141e06980a932cccd9",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=alkyl+nitrite&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Poppers",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-poppers"
+        },
+        {
+          "checked": [
+            {
+              "file": "find-06-1.json",
+              "result_ids": [
+                "CHEBI:67900",
+                "CHEBI:139033",
+                "CHEBI:87440"
+              ],
+              "retrieved_at": "2026-12-05T17:33:02+00:00",
+              "sha256": "3b78c3f96bdcd520d016b883cf4ebd31bdb412681494eb4bb102c4cce75d53f6",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=Salvia+divinorum&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Salvia divinorum",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-salvia-divinorum"
+        },
+        {
+          "checked": [
+            {
+              "file": "find-07-1.json",
+              "result_ids": [
+                "CHEBI:139505",
+                "CHEBI:208475"
+              ],
+              "retrieved_at": "2026-12-05T17:33:02+00:00",
+              "sha256": "51d7640865a41fbf36d476540fde740924d91bdf80bf4ea0f8a7f60702da2ce0",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=Psilocybe+cubensis&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Psilocybe cubensis",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-psilocybe-cubensis"
+        },
+        {
+          "checked": [
+            {
+              "file": "find-08-1.json",
+              "result_ids": [
+                "CHEBI:221476",
+                "CHEBI:223308"
+              ],
+              "retrieved_at": "2026-12-05T17:33:02+00:00",
+              "sha256": "9076fd43a438ac469107fc5f100d0842969e0a8e2dde92c65f55b54c69bd6890",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=Amanita+muscaria&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Amanita muscaria",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-amanita-muscaria"
+        },
+        {
+          "checked": [
+            {
+              "file": "chebi-3223.json",
+              "retrieved_at": "2026-12-05T17:33:22+00:00",
+              "sha256": "1607501af455ff043a77ad347814f7f01713d933a8af363dc49a38159ee416e5",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/3223/"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Buspirone",
+          "note": "The catalogue record lacks a reviewed structural link to CHEBI:3223. The exact medicine role remains unresolved because ChEBI’s broader roles also conflict with the ingredient’s anxiolytic classification.",
+          "reason": "no-reviewed-exact-identity",
+          "review": "reviewed",
+          "substance_id": "pw-buspirone"
+        },
+        {
+          "checked": [
+            {
+              "file": "chebi-9720.json",
+              "retrieved_at": "2026-12-05T17:33:22+00:00",
+              "sha256": "0de3fe7c9857b9f8e9cc7f7201f7751f4f68606556e6162198d4ba7a99ab08a0",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/9720/"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Trihexyphenidyl",
+          "note": "The name-matched ChEBI free base lists antiparkinson drug, outside the approved Medicines role map. This source pass has no reviewed exact-ID crosswalk.",
+          "reason": "no-eligible-role",
+          "review": "reviewed",
+          "substance_id": "pw-trihexyphenidyl"
+        },
+        {
+          "checked": [
+            {
+              "file": "chebi-9725.json",
+              "retrieved_at": "2026-12-05T17:33:22+00:00",
+              "sha256": "76349ae33bcfc51a7eb71bda577e517e3c434d854f4bea624e8bac0e133862c3",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/9725/"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Alimemazine",
+          "note": "The exact free-base record is Trimeprazine. Its phenothiazine structure does not establish a covered class.",
+          "reason": "no-eligible-role",
+          "review": "reviewed",
+          "substance_id": "ref-zzhlyydviopzbe-uhfffaoysa-n"
+        },
+        {
+          "class_id": null,
+          "display_name": "Salvinorin A",
+          "note": "Existing identity hold distinguishes the plant and isolated compound.",
+          "reason": "preserved-hold",
+          "review": "reviewed",
+          "substance_id": "pw-salvinorin-a"
+        },
+        {
+          "checked": [
+            {
+              "file": "find-13-1.json",
+              "result_ids": [
+                "CHEBI:75756",
+                "CHEBI:147387",
+                "CHEBI:60528"
+              ],
+              "retrieved_at": "2026-12-05T17:33:03+00:00",
+              "sha256": "af989aaa3ce3b5e136454b66aba544aa63eea93e7a2a3808930b115d3cf31ad4",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=morning+glory&size=15"
+            },
+            {
+              "file": "query-empty-12.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:25+00:00",
+              "sha256": "5e94e85f193aef1f16f51d8c54d5fd4ac5e0ba904e8b65d771cd8c6c7c222fbd",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=Ipomoea+tricolor&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Morning glory",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-morning-glory"
+        },
+        {
+          "checked": [
+            {
+              "file": "query-empty-03.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "3c2bd3751c6a0397623b5fefe5e7fb0f7642c040a0a4b3347cc03e727cea3303",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=Nymphaea+caerulea&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Blue Lotus",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-blue-lotus"
+        },
+        {
+          "checked": [
+            {
+              "file": "find-15-1.json",
+              "result_ids": [
+                "CHEBI:70027",
+                "CHEBI:138955",
+                "CHEBI:16684"
+              ],
+              "retrieved_at": "2026-12-05T17:33:03+00:00",
+              "sha256": "ed83fb87687e41e2427ac8ce2d23c4db0b8f3023bdb70f55ecb3cb9199a0c5e9",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=Datura&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Datura (botany)",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-datura-botany"
+        },
+        {
+          "class_id": null,
+          "display_name": "Banisteriopsis caapi",
+          "note": "Existing identity hold distinguishes the plant and Ayahuasca.",
+          "reason": "preserved-hold",
+          "review": "reviewed",
+          "substance_id": "pw-banisteriopsis-caapi"
+        },
+        {
+          "checked": [
+            {
+              "file": "find-17-1.json",
+              "result_ids": [
+                "CHEBI:197482",
+                "CHEBI:5623"
+              ],
+              "retrieved_at": "2026-12-05T17:33:03+00:00",
+              "sha256": "673b907ff638624451a2664c9eb4c5f5ee229ad69cea3118f846a881fe183f23",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=Peganum+harmala&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Peganum harmala",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-peganum-harmala"
+        },
+        {
+          "checked": [
+            {
+              "file": "query-empty-04.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "0644e933374bb24732440c79ad0400084320174ab8cb776032c56d30bd0c37d4",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=Anadenanthera+peregrina&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Anadenanthera peregrina",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-anadenanthera-peregrina"
+        },
+        {
+          "checked": [
+            {
+              "file": "find-19-1.json",
+              "result_ids": [
+                "CHEBI:46750",
+                "CHEBI:27958"
+              ],
+              "retrieved_at": "2026-12-05T17:33:03+00:00",
+              "sha256": "9198e0499430a46e838945c62127d44b4a47409a73be0b1aec4b5990138fca6a",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=Erythroxylum+coca&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Coca",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-coca"
+        },
+        {
+          "checked": [
+            {
+              "file": "chebi-753234.json",
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "2ae52e59ba99af1175f5e187495ba683b1b94207505edfb96c5029b32b70ab1c",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/753234/"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Cocoa",
+          "note": "The food-material record has cardiovascular and antihypertensive roles, neither a mapped class.",
+          "reason": "no-eligible-role",
+          "review": "reviewed",
+          "substance_id": "pw-cocoa"
+        },
+        {
+          "class_id": null,
+          "display_name": "1,3-Butanediol",
+          "note": "The original record carries DMT information and remains held.",
+          "reason": "preserved-hold",
+          "review": "reviewed",
+          "substance_id": "pw-1-3-butanediol"
+        },
+        {
+          "class_id": "opioids",
+          "display_name": "Etodesnitazene",
+          "evidence": {
+            "locator": "#/ontology_relations/outgoing_relations/0/final_name",
+            "original_class": "opioid analgesic",
+            "provider": "chebi",
+            "snapshot": {
+              "file": "chebi-234368.json",
+              "retrieved_at": "2026-12-05T17:33:22+00:00",
+              "sha256": "039e14fb900b3f55aa7a41fece5c6dd08aec72de6b445f05123fa0e67bc9c6a9",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/234368/"
+            },
+            "source_id": "CHEBI:234368",
+            "url": "https://www.ebi.ac.uk/chebi/CHEBI:234368",
+            "version": "2025-05-22T15:14:38Z"
+          },
+          "identity": {
+            "inchikey": "BMLPNUNXHUGDOI-UHFFFAOYSA-N",
+            "kind": "confirmed-reference-identity",
+            "locator": "#/66/records/0",
+            "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+            "revision": "127b94e459c69efabbc46ec103313cf2bde2e27b",
+            "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+          },
+          "other_labels": [
+            {
+              "locator": "#/ontology_relations/outgoing_relations/1/final_name",
+              "original_class": "μ-opioid receptor agonist",
+              "provider": "chebi",
+              "snapshot": {
+                "file": "chebi-234368.json",
+                "retrieved_at": "2026-12-05T17:33:22+00:00",
+                "sha256": "039e14fb900b3f55aa7a41fece5c6dd08aec72de6b445f05123fa0e67bc9c6a9",
+                "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/234368/"
+              },
+              "source_id": "CHEBI:234368",
+              "url": "https://www.ebi.ac.uk/chebi/CHEBI:234368",
+              "version": "2025-05-22T15:14:38Z"
+            }
+          ],
+          "review": "reviewed",
+          "rule": "exact-chebi-role",
+          "substance_id": "ref-bmlpnunxhugdoi-uhfffaoysa-n"
+        },
+        {
+          "class_id": null,
+          "display_name": "Glaucine",
+          "note": "Existing opioid applicability hold stays in force.",
+          "reason": "preserved-hold",
+          "review": "reviewed",
+          "substance_id": "ref-ruziuyosrdwyqf-hnnxbmfysa-n"
+        },
+        {
+          "checked": [
+            {
+              "file": "query-empty-05.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "69fbbc4fd64f6dd01e1b367165045ef7c0ea505d5c262d79160c8a0987a46766",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=rilmazolam&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Rilmazolam",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "ref-ymjxpugnwiwfji-uhfffaoysa-n"
+        },
+        {
+          "class_id": "medicines",
+          "display_name": "Perazine",
+          "evidence": {
+            "locator": "#/ontology_relations/outgoing_relations/5/final_name",
+            "original_class": "phenothiazine antipsychotic drug",
+            "provider": "chebi",
+            "snapshot": {
+              "file": "chebi-59118.json",
+              "retrieved_at": "2026-12-05T17:33:22+00:00",
+              "sha256": "d78a9ed76e418f9a58fca45019e528f9c812e4f7f6fb6d4d3ea1d5d607309ea2",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/59118/"
+            },
+            "source_id": "CHEBI:59118",
+            "url": "https://www.ebi.ac.uk/chebi/CHEBI:59118",
+            "version": "2017-02-22T20:37:08Z"
+          },
+          "identity": {
+            "inchikey": "WEYVCQFUGFRXOM-UHFFFAOYSA-N",
+            "kind": "confirmed-reference-identity",
+            "locator": "#/121/records/0",
+            "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
+            "revision": "127b94e459c69efabbc46ec103313cf2bde2e27b",
+            "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
+          },
+          "other_labels": [
+            {
+              "locator": "#/ontology_relations/outgoing_relations/1/final_name",
+              "original_class": "antipsychotic agent",
+              "provider": "chebi",
+              "snapshot": {
+                "file": "chebi-59118.json",
+                "retrieved_at": "2026-12-05T17:33:22+00:00",
+                "sha256": "d78a9ed76e418f9a58fca45019e528f9c812e4f7f6fb6d4d3ea1d5d607309ea2",
+                "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/59118/"
+              },
+              "source_id": "CHEBI:59118",
+              "url": "https://www.ebi.ac.uk/chebi/CHEBI:59118",
+              "version": "2017-02-22T20:37:08Z"
+            },
+            {
+              "locator": "#/ontology_relations/outgoing_relations/4/final_name",
+              "original_class": "antidepressant",
+              "provider": "chebi",
+              "snapshot": {
+                "file": "chebi-59118.json",
+                "retrieved_at": "2026-12-05T17:33:22+00:00",
+                "sha256": "d78a9ed76e418f9a58fca45019e528f9c812e4f7f6fb6d4d3ea1d5d607309ea2",
+                "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/59118/"
+              },
+              "source_id": "CHEBI:59118",
+              "url": "https://www.ebi.ac.uk/chebi/CHEBI:59118",
+              "version": "2017-02-22T20:37:08Z"
+            }
+          ],
+          "review": "reviewed",
+          "rule": "exact-chebi-role",
+          "substance_id": "ref-weyvcqfugfrxom-uhfffaoysa-n"
+        },
+        {
+          "checked": [
+            {
+              "file": "chebi-134754.json",
+              "retrieved_at": "2026-12-05T17:41:24+00:00",
+              "sha256": "81c49fca5f8fbd11c31dc3273e31b5ecf9380cacdc2806f42acbd264a7976f97",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/134754/"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Methylhexanamine",
+          "note": "The ChEBI structure matches the exact catalogue InChIKey. The record carries no mapped role.",
+          "reason": "no-eligible-role",
+          "review": "reviewed",
+          "substance_id": "ref-yahrdlicuyedau-uhfffaoysa-n"
+        },
+        {
+          "checked": [
+            {
+              "file": "chebi-4110.json",
+              "retrieved_at": "2026-12-05T17:33:22+00:00",
+              "sha256": "5a52b7d700d95a6da106e77645520c54fdf412a6284a8afbe5d4d1d79d465ac3",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/4110/"
+            },
+            {
+              "file": "chebi-59332.json",
+              "retrieved_at": "2026-12-05T17:41:24+00:00",
+              "sha256": "d90c89cbbe5f075a3e1a51afcef77fab78ea1ae8e74e5f07d43a904d34067834",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/59332/"
+            }
+          ],
+          "class_id": null,
+          "display_name": "Cathinone",
+          "note": "CHEBI:4110 specifies the (S)-stereoisomer. The catalogue record does not resolve that stereochemistry, and the unspecified record CHEBI:59332 provides no mapped role.",
+          "reason": "no-reviewed-exact-identity",
+          "review": "reviewed",
+          "substance_id": "pw-cathinone"
+        },
+        {
+          "checked": [
+            {
+              "file": "find-28-1.json",
+              "result_ids": [
+                "CHEBI:46790"
+              ],
+              "retrieved_at": "2026-12-05T17:33:08+00:00",
+              "sha256": "0035372203e28db97c251ad129b99350036f202056c8bfe7b25c4cf01766ae85",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=DMXE&size=15"
+            },
+            {
+              "file": "query-empty-08.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:23+00:00",
+              "sha256": "48de3dca0abd9a4384ca8278cc2ab3d4188fcfba5544cced70a32d58c2be2755",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=deoxymethoxetamine&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "DMXE",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "ref-wimlpryzjqnqle-uhfffaoysa-n"
+        },
+        {
+          "checked": [
+            {
+              "file": "query-empty-09.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:25+00:00",
+              "sha256": "771308332fb60c3ca4adef81557b0f2377a5d8d9504a7746a445f84b7e0f6edf",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=N-Desethylisotonitazene&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "N-Desethylisotonitazene",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "ref-hhbrzwrjzicfrp-uhfffaoysa-n"
+        },
+        {
+          "checked": [
+            {
+              "file": "query-empty-10.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:24+00:00",
+              "sha256": "5bd65214677418c3f5d4ce90a4bd3801c67bd44c1c6bf59bbf286655d5e3934a",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=4-BMC&size=15"
+            },
+            {
+              "file": "query-empty-11.json",
+              "result_ids": [],
+              "retrieved_at": "2026-12-05T17:33:25+00:00",
+              "sha256": "3e519ae1eabf0f212ec8ffc81f75718693b4b0aefd0d8c4127732513dcd0ffbe",
+              "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=4-bromomethcathinone&size=15"
+            }
+          ],
+          "class_id": null,
+          "display_name": "4-BMC",
+          "reason": "no-exact-chebi-class-record",
+          "review": "reviewed",
+          "substance_id": "pw-4-bmc"
+        }
+      ],
+      "source": {
+        "id": "chebi",
+        "license": "CC BY 4.0",
+        "publisher": "ChEBI, EMBL-EBI and contributors",
+        "terms_url": "https://www.ebi.ac.uk/chebi/about#licensing"
+      }
+    }
+  ],
+  "catalogue_version": "2026-12-05.prescription-identities.1",
+  "coverage": {
+    "catalogue_classified_if_imported": 414,
+    "catalogue_unclassified_if_imported": 101,
+    "focus_checked": 30,
+    "focus_remaining": 28,
+    "proposed_classifications": 2
+  },
+  "format": "saiko.catalogue.classes.gap-proposal.v1",
+  "version": "2026-12-05.catalogue-class-gaps.1"
+}
