@@ -1,0 +1,125 @@
+{
+  "status": "unreviewed",
+  "scope": "Candidate ingredient identity and exact same-ingredient search names.",
+  "backlog_issue": "https://github.com/saiko-app/catalogue/issues/3",
+  "baseline": {
+    "release": "catalogue-1",
+    "version": "2026-11-27.psychonautwiki.pregabalin.3",
+    "sqlite_sha256": "f97283fbc95f7ef2a6914c9e378cef136f486d5e9e60ffc70fcf8056ac3a4c92"
+  },
+  "sources": {
+    "chebi": {
+      "publisher": "ChEBI, EMBL-EBI and contributors",
+      "version": "CHEBI:46195 modified 2026-08-29T08:18:37.588459Z, live API snapshot",
+      "retrieved": "2026-12-05",
+      "url": "https://www.ebi.ac.uk/chebi/CHEBI:46195",
+      "license": "CC BY 4.0 for ChEBI data, subject to third-party rights",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_record": "https://www.ebi.ac.uk/chebi/about#licensing",
+      "terms_url": "https://www.ebi.ac.uk/about/terms-of-use/",
+      "adaptation": "Selected factual identity fields and names. Used the ASCII name fields and capitalized the first letter where needed.",
+      "files": [
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/46195/",
+          "sha256": "f253ce4b42b8baeea62eb8028741c4ce8f14e3ebe6e945a6ee4c7be2ba141d3c"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=paracetamol&size=100",
+          "sha256": "3f1964dee43d939aec47a021ff7353a0791cba79dab0bec49dcff04ed5b7fbcf"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=acetaminophen&size=100",
+          "sha256": "64d0f2af782ae7b1fe9adb0eb23d590d02c31c91fc6745dc7e5d438b124212e9"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=acetaminofen&size=100",
+          "sha256": "dae718612779c1d6f1ba0245f9197a89bbd6efef18127c1ba76775128ece48a4"
+        }
+      ]
+    },
+    "pubchem": {
+      "publisher": "NIH NLM NCBI PubChem and contributing sources",
+      "version": "CID 1983, live PUG REST snapshots",
+      "retrieved": "2026-12-05",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1983",
+      "license": "NCBI molecular data policy, with contributor rights retained. Only factual identifiers and matching evidence used.",
+      "license_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "files": [
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/paracetamol/cids/JSON?name_type=complete",
+          "sha256": "c549b678da7c5b357d03b86ecb386003d8c6ac2397e5817a569f7d8a189d3ef2"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acetaminophen/cids/JSON?name_type=complete",
+          "sha256": "c549b678da7c5b357d03b86ecb386003d8c6ac2397e5817a569f7d8a189d3ef2"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acetaminofen/cids/JSON?name_type=complete",
+          "sha256": "c549b678da7c5b357d03b86ecb386003d8c6ac2397e5817a569f7d8a189d3ef2"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/1983/property/InChIKey/JSON",
+          "sha256": "30619027c0a4f19613ae60bba641a29b714656be0b9836e8cdbe9d990c73a691"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/1983/synonyms/JSON",
+          "sha256": "f67b748e5348358f075c14248f638c2d46d423abc513cfa76c3e72c1ccae7a73"
+        }
+      ]
+    },
+    "nlm-mesh": {
+      "publisher": "U.S. National Library of Medicine (NLM), Medical Subject Headings (MeSH)",
+      "version": "D000082 lastUpdated 2015-11-23, live descriptor snapshot",
+      "retrieved": "2026-12-05",
+      "url": "https://id.nlm.nih.gov/mesh/D000082.html",
+      "license": "NLM Terms and Conditions for MeSH data",
+      "license_url": "https://www.nlm.nih.gov/databases/download/terms_and_conditions_mesh.html",
+      "adaptation": "Selected the English descriptor label verbatim. Credit NLM, identify the snapshot, and imply no endorsement.",
+      "files": [
+        {
+          "url": "https://id.nlm.nih.gov/mesh/D000082.json",
+          "sha256": "53fd3c353a51ada5ddc152f4acd000ef830f0f4b33519669085d3b148ba83629"
+        }
+      ]
+    }
+  },
+  "substance": {
+    "id": "ref-rzvajinkpmorjf-uhfffaoysa-n",
+    "name": "Paracetamol",
+    "source": "chebi",
+    "locator": "CHEBI:46195, ascii_name",
+    "identity_evidence": {
+      "full_inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+      "records": [
+        {
+          "source": "chebi",
+          "record_id": "CHEBI:46195",
+          "locator": "chebi_accession and default_structure.standard_inchi_key"
+        },
+        {
+          "source": "pubchem",
+          "record_id": "CID 1983",
+          "locator": "complete name lookups, Synonym and PropertyTable.Properties[0].InChIKey"
+        }
+      ]
+    }
+  },
+  "aliases": [
+    {
+      "substance_id": "ref-rzvajinkpmorjf-uhfffaoysa-n",
+      "text": "Acetaminophen",
+      "kind": "common",
+      "source": "nlm-mesh",
+      "locator": "Descriptor D000082, label.@value (English)",
+      "corroboration": "pubchem CID 1983, complete-name lookup and exact synonym"
+    },
+    {
+      "substance_id": "ref-rzvajinkpmorjf-uhfffaoysa-n",
+      "text": "Acetaminofen",
+      "kind": "common",
+      "source": "chebi",
+      "locator": "CHEBI:46195, names.SYNONYM entry with ascii_name Acetaminofen, source ChemIDplus, status C",
+      "corroboration": "pubchem CID 1983, complete-name lookup and exact synonym"
+    }
+  ]
+}
