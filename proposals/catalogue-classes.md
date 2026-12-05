@@ -18,6 +18,26 @@ When several eligible source labels map to these groups, choose the first applic
 
 The catalogue class notes credit [PsychonautWiki contributors](https://psychonautwiki.org/wiki/Copyrights) and retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each row pins the original class field and frozen record. The original wiki revision is unknown where the release source records it as unknown. Ingredient role evidence credits [ChEBI, EMBL-EBI and contributors](https://www.ebi.ac.uk/chebi/about#licensing) under CC BY 4.0.
 
+## Reviewed coverage
+
+The [versioned lookup source](catalogue-classes-reviewed-2026-12-05.json) covers the 511 composed catalogue IDs and the four approved prescription identities, for 515 total. The nine independent Opus 5.5 reviews checked all 507 rows outside the coordinator's pilot. The receipt digest for each review and the digest of the exact reviewed batch are in the data file.
+
+| Batch | Classified | Unclassified |
+| --- | ---: | ---: |
+| Coordinator pilot | 8 | 0 |
+| 1 | 37 | 19 |
+| 2 | 34 | 22 |
+| 3 | 28 | 29 |
+| 4 | 24 | 32 |
+| 5 | 37 | 19 |
+| 6 | 33 | 24 |
+| 7 | 32 | 24 |
+| 8 | 31 | 25 |
+| 9 | 23 | 34 |
+| Total | 287 | 228 |
+
+MDMA uses entactogens and retains its stimulant label as evidence. The two added medicine assignments use exact roles for [sertraline](https://www.ebi.ac.uk/chebi/CHEBI:9123) and [amitriptyline](https://www.ebi.ac.uk/chebi/CHEBI:2666). Levothyroxine and paracetamol remain unclassified in this snapshot. The fallback covers missing eligible evidence and all four existing identity holds. The eugeroics key is defined with zero selected assignments after precedence.
+
 ## App input
 
 The authoring pipeline needs a validated, versioned lookup from the exact catalogue `substance_id` to an optional `class_id`. Each assignment carries its review state and source record. A group has a stable key and a display label. The shared catalogue reader should expose the group and its source without parsing note prose. Stable group keys let the app localize the titles and choose icons without storing either in substance records.
