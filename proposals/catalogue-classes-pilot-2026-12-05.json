@@ -1,0 +1,137 @@
+{
+  "status": "unreviewed",
+  "scope": "Candidate browse classes for explicitly selected existing catalogue IDs.",
+  "baseline": {
+    "release": "catalogue-1",
+    "version": "2026-11-27.psychonautwiki.pregabalin.3",
+    "sqlite_sha256": "f97283fbc95f7ef2a6914c9e378cef136f486d5e9e60ffc70fcf8056ac3a4c92"
+  },
+  "source": {
+    "publisher": "PsychonautWiki contributors",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "terms_url": "https://psychonautwiki.org/wiki/Copyrights",
+    "adaptation": "Selected published psychoactive class notes and standardized singular labels to plural browse headings."
+  },
+  "classes": {
+    "depressants": "Depressants",
+    "dissociatives": "Dissociatives",
+    "opioids": "Opioids",
+    "psychedelics": "Psychedelics",
+    "stimulants": "Stimulants"
+  },
+  "assignments": [
+    {
+      "substance_id": "pw-alprazolam",
+      "display_name": "Alprazolam",
+      "class_id": "depressants",
+      "review": "unreviewed",
+      "evidence": {
+        "source_id": "pw-alprazolam",
+        "url": "https://psychonautwiki.org/wiki/Alprazolam",
+        "version": "Retrieved 2026-10-28T21:33:42.786794+00:00; response SHA-256 4724dc78ac9ee3f07dc51b303d89dbbb976ddca2fa0347e55eb54fd5780de505; matched wiki revision unknown",
+        "claim_id": "pw-alprazolam-class-psychoactive-0",
+        "locator": "raw/page-0100.json#/data/substances/0/class/psychoactive/0",
+        "original_class": "Depressant"
+      }
+    },
+    {
+      "substance_id": "pw-caffeine",
+      "display_name": "Caffeine",
+      "class_id": "stimulants",
+      "review": "unreviewed",
+      "evidence": {
+        "source_id": "pw-caffeine",
+        "url": "https://psychonautwiki.org/wiki/Caffeine",
+        "version": "Retrieved 2026-10-28T21:33:44.045435+00:00; response SHA-256 ceccfa534d193c180e2babed08fd7212990927190c5f2a7e6df48be848c6ce00; matched wiki revision unknown",
+        "claim_id": "pw-caffeine-class-psychoactive-0",
+        "locator": "raw/page-0125.json#/data/substances/3/class/psychoactive/0",
+        "original_class": "Stimulants"
+      }
+    },
+    {
+      "substance_id": "pw-dextroamphetamine",
+      "display_name": "Dextroamphetamine",
+      "class_id": "stimulants",
+      "review": "unreviewed",
+      "evidence": {
+        "source_id": "pw-dextroamphetamine",
+        "url": "https://psychonautwiki.org/wiki/Dextroamphetamine",
+        "version": "Retrieved 2026-10-28T21:33:45.209684+00:00; response SHA-256 5037085624847238f8513f2cd3f3366385c14f3c1939544d33b7475f813c41f1; matched wiki revision unknown",
+        "claim_id": "pw-dextroamphetamine-class-psychoactive-0",
+        "locator": "raw/page-0150.json#/data/substances/9/class/psychoactive/0",
+        "original_class": "Stimulants"
+      }
+    },
+    {
+      "substance_id": "pw-diazepam",
+      "display_name": "Diazepam",
+      "class_id": "depressants",
+      "review": "unreviewed",
+      "evidence": {
+        "source_id": "pw-diazepam",
+        "url": "https://psychonautwiki.org/wiki/Diazepam",
+        "version": "Retrieved 2026-10-28T21:33:45.209684+00:00; response SHA-256 5037085624847238f8513f2cd3f3366385c14f3c1939544d33b7475f813c41f1; matched wiki revision unknown",
+        "claim_id": "pw-diazepam-class-psychoactive-0",
+        "locator": "raw/page-0150.json#/data/substances/16/class/psychoactive/0",
+        "original_class": "Depressant"
+      }
+    },
+    {
+      "substance_id": "pw-fentanyl",
+      "display_name": "Fentanyl",
+      "class_id": "opioids",
+      "review": "unreviewed",
+      "evidence": {
+        "source_id": "pw-fentanyl",
+        "url": "https://psychonautwiki.org/wiki/Fentanyl",
+        "version": "Retrieved 2026-10-28T21:33:46.381244+00:00; response SHA-256 91a4bb40f8803edf5b120ffe6af929472091715c830a71aa83647ef45968d4a5; matched wiki revision unknown",
+        "claim_id": "pw-fentanyl-class-psychoactive-0",
+        "locator": "raw/page-0175.json#/data/substances/19/class/psychoactive/0",
+        "original_class": "Opioids"
+      }
+    },
+    {
+      "substance_id": "pw-ketamine",
+      "display_name": "Ketamine",
+      "class_id": "dissociatives",
+      "review": "unreviewed",
+      "evidence": {
+        "source_id": "pw-ketamine",
+        "url": "https://psychonautwiki.org/wiki/Ketamine",
+        "version": "Retrieved 2026-10-28T21:33:48.771792+00:00; response SHA-256 14577300fc48c57babb1edc751149648e9e7df0dac4b15c806536a5f7777cf82; matched wiki revision unknown",
+        "claim_id": "pw-ketamine-class-psychoactive-0",
+        "locator": "raw/page-0225.json#/data/substances/1/class/psychoactive/0",
+        "original_class": "Dissociatives"
+      }
+    },
+    {
+      "substance_id": "pw-lsd",
+      "display_name": "LSD",
+      "class_id": "psychedelics",
+      "review": "unreviewed",
+      "evidence": {
+        "source_id": "pw-lsd",
+        "url": "https://psychonautwiki.org/wiki/LSD",
+        "version": "Retrieved 2026-10-28T21:33:48.771792+00:00; response SHA-256 14577300fc48c57babb1edc751149648e9e7df0dac4b15c806536a5f7777cf82; matched wiki revision unknown",
+        "claim_id": "pw-lsd-class-psychoactive-0",
+        "locator": "raw/page-0225.json#/data/substances/2/class/psychoactive/0",
+        "original_class": "Psychedelic"
+      }
+    },
+    {
+      "substance_id": "pw-methylphenidate",
+      "display_name": "Methylphenidate",
+      "class_id": "stimulants",
+      "review": "unreviewed",
+      "evidence": {
+        "source_id": "pw-methylphenidate",
+        "url": "https://psychonautwiki.org/wiki/Methylphenidate",
+        "version": "Retrieved 2026-10-28T21:33:50.084077+00:00; response SHA-256 a20779e37a705aa5126b39b852d5a7c58403277f84a82d9d6a1ad8bc6ca36e41; matched wiki revision unknown",
+        "claim_id": "pw-methylphenidate-class-psychoactive-0",
+        "locator": "raw/page-0250.json#/data/substances/6/class/psychoactive/0",
+        "original_class": "Stimulants"
+      }
+    }
+  ]
+}
