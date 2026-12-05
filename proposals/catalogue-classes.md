@@ -1,16 +1,22 @@
 # Catalogue Classes data
 
-The Classes view needs a browse class for each catalogue substance where the evidence supports one. The [pilot](catalogue-classes-pilot-2026-12-05.json) proposes eight individual assignments across five groups. It uses the exact substance IDs and class note locators in the immutable [catalogue-1 release](https://github.com/saiko-app/catalogue/releases/tag/catalogue-1).
+The Classes view needs a browse class for each catalogue substance where the evidence supports one. The coordinator approved the [eight pilot assignments](catalogue-classes-pilot-2026-12-05.json) using their exact IDs and class field locators in the immutable [catalogue-1 release](https://github.com/saiko-app/catalogue/releases/tag/catalogue-1). [Review decision](https://github.com/saiko-app/catalogue/pull/9#issuecomment-7441683025)
+
+## Class keys and precedence
+
+The class keys are `stimulants`, `depressants`, `psychedelics`, `entactogens`, `dissociatives`, `opioids`, `cannabinoids`, `nootropics`, `deliriants`, `hallucinogens`, `eugeroics`, `oneirogens` and `medicines`. **Not classified** is the fallback.
+
+When several eligible source labels map to these groups, choose the first applicable browse group in this order: entactogens, psychedelics, dissociatives, deliriants, opioids, cannabinoids, stimulants, depressants, eugeroics, nootropics, oneirogens, hallucinogens. Each assignment retains its selection rule and the other original labels with their locators. A documented antidepressant, antipsychotic or hypnotic classification can support **Medicines** when there is no eligible class in the precedence list. Review medication roles against an exact cited ingredient source.
 
 ## Review and coverage
 
 1. List the distinct substance IDs in the target catalogue and its active supplements. Keep the catalogue version with the review set so the coverage count is reproducible.
 2. Select at most one class for an ID. Check the original source field, exact substance identity, revision or frozen response hash, and reuse terms. Record the original label and the proposed browse group. Keep chemical structure, pharmacological use and psychoactive categories distinct during review. A source may describe more than one of these.
-3. If the identity is held, the class is absent, sources disagree, or several groups fit and the evidence cannot support one selection, leave the ID unclassified. Review salts, mixtures and broad material entries on their own evidence. Search aliases, product names and name similarity supply no class mapping.
+3. If the identity is held, the class is absent, or the evidence cannot support a mapped class, leave the ID unclassified. Review salts, mixtures and broad material entries on their own evidence. Search aliases, product names and name similarity supply no class mapping.
 4. Review the selected rows before activation. A draft row has `review: unreviewed`. After independent review, only reviewed assignments enter the app catalogue. Report the classified and unclassified counts before each batch is accepted.
 5. Continue in small, auditable batches. Existing attributed class notes are leads. Review the underlying field and any linked identity hold before using one. A source restriction or later withdrawal removes the assignment and restores the fallback.
 
-The pilot derives five plural group labels from the cited [PsychonautWiki](https://psychonautwiki.org/wiki/Copyrights) class fields. It credits PsychonautWiki contributors and retains [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The frozen record and exact field are pinned in each row. The original wiki revision is unknown where the release source records it as unknown.
+The catalogue class notes credit [PsychonautWiki contributors](https://psychonautwiki.org/wiki/Copyrights) and retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each row pins the original class field and frozen record. The original wiki revision is unknown where the release source records it as unknown. Ingredient role evidence credits [ChEBI, EMBL-EBI and contributors](https://www.ebi.ac.uk/chebi/about#licensing) under CC BY 4.0.
 
 ## App input
 
