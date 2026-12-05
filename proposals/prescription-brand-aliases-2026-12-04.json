@@ -1,0 +1,321 @@
+{
+  "status": "unreviewed",
+  "scope": "Brand search aliases for existing catalogue IDs. Region and product references document identity evidence. Formulations, salts and routes require separate applicability review for any clinical use of the records.",
+  "baseline": {
+    "release": "catalogue-1",
+    "version": "2026-11-27.psychonautwiki.pregabalin.3",
+    "sqlite_sha256": "f97283fbc95f7ef2a6914c9e378cef136f486d5e9e60ffc70fcf8056ac3a4c92"
+  },
+  "sources": {
+    "bdpm": {
+      "publisher": "Base de données publique des médicaments (ANSM, HAS, UNCAM and the French Ministry of Health)",
+      "version": "2026-11-30",
+      "retrieved": "2026-12-04",
+      "url": "https://base-donnees-publique.medicaments.gouv.fr/telechargement",
+      "license": "Etalab Licence Ouverte 1.0, October 2011",
+      "license_url": "https://base-donnees-publique.medicaments.gouv.fr/docs/telechargement/licence_bdpm.pdf",
+      "adaptation": "Selected single-ingredient marketed products. Extracted the brand from the specialty name and matched the CIS to its active ingredient.",
+      "files": [
+        {
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt",
+          "sha256": "2e520bd856ff7bc849028ef8f6248b1fc9414d01cd97efced58f659a234b9904"
+        },
+        {
+          "url": "https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt",
+          "sha256": "0a8552de090d38f989d2858f263b2b45e0c364c7502021dce1ee171781fa064e"
+        }
+      ]
+    },
+    "nhsbsa-pca": {
+      "publisher": "NHS Business Services Authority",
+      "version": "Prescription Cost Analysis England 2025/26, national financial-year workbook v001",
+      "retrieved": "2026-12-04",
+      "url": "https://www.nhsbsa.nhs.uk/statistical-collections/prescription-cost-analysis-england/prescription-cost-analysis-england-202526",
+      "license": "Open Government Licence 3.0",
+      "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "license_record": "https://opendata.nhsbsa.net/dataset/prescription-cost-analysis-pca-annual-statistics",
+      "adaptation": "Selected brand names and matching chemical-substance names from the Presentations sheet. Brand spellings were extracted without strength or dosage form.",
+      "files": [
+        {
+          "url": "https://nhsbsa-opendata.s3.eu-west-2.amazonaws.com/pca/pca_summary_tables_2025_26_v001.xlsx",
+          "sha256": "56d842e23c458a4cedaf1dec9de0200b5f1b26a3bccb795dc0f0069d7ccde6fe"
+        }
+      ]
+    },
+    "openfda-ndc": {
+      "publisher": "U.S. Food and Drug Administration, with product listings from Viatris Specialty LLC and Cosette Pharmaceuticals, Inc.",
+      "version": "NDC Directory API last_updated 2026-12-03",
+      "retrieved": "2026-12-04",
+      "url": "https://open.fda.gov/apis/drug/ndc/",
+      "license": "CC0 1.0 for applicable factual openFDA fields, with third-party exclusions",
+      "license_url": "https://open.fda.gov/license/",
+      "adaptation": "Selected factual brand and single active-ingredient names, matched by Product NDC. Product label links are references.",
+      "files": [
+        {
+          "url": "https://api.fda.gov/drug/ndc.json?search=brand_name%3A%22Ambien+CR%22&limit=20",
+          "sha256": "4b551f1d6185f1fbf8edd8fdde975c69cf1381097a5b93c4405a0bce8d5e8930"
+        },
+        {
+          "url": "https://api.fda.gov/drug/ndc.json?search=brand_name%3A%22Lyrica+CR%22&limit=20",
+          "sha256": "5b1be6c1aeed20ca5207bbbe7cd0230265d70398849ae5d8a4f7df2eecc42899"
+        },
+        {
+          "url": "https://api.fda.gov/drug/ndc.json?search=brand_name%3A%22Xanax+XR%22&limit=20",
+          "sha256": "b2fcf1913291b85e9c0949f714a10789fa904e0a4fad31f3a8710a1ff51f4623"
+        }
+      ]
+    }
+  },
+  "aliases": [
+    {
+      "substance_id": "pw-alprazolam",
+      "text": "Xanax XR",
+      "kind": "brand",
+      "market": "US",
+      "source": "openfda-ndc",
+      "locator": "Product NDC 58151-505",
+      "source_active_ingredient": "alprazolam",
+      "product_reference": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c8990714-c2f5-4b0c-9f1c-91d77156d962"
+    },
+    {
+      "substance_id": "pw-dextroamphetamine",
+      "text": "Amfexa",
+      "kind": "brand",
+      "market": "GB",
+      "source": "nhsbsa-pca",
+      "locator": "Presentations, BNF 0404000L0BGAAAJ",
+      "source_active_ingredient": "Dexamfetamine sulfate",
+      "product_reference": "https://www.medicines.org.uk/emc/product/5004/smpc"
+    },
+    {
+      "substance_id": "pw-lisdexamfetamine",
+      "text": "Elvanse Adult",
+      "kind": "brand",
+      "market": "GB",
+      "source": "nhsbsa-pca",
+      "locator": "Presentations, BNF 0404000U0BDAAAB",
+      "source_active_ingredient": "Lisdexamfetamine dimesylate",
+      "product_reference": "https://www.medicines.org.uk/emc/product/6828/smpc"
+    },
+    {
+      "substance_id": "pw-lorazepam",
+      "text": "Temesta",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 67917629, SA 00561",
+      "source_active_ingredient": "LORAZÉPAM",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67917629/extrait"
+    },
+    {
+      "substance_id": "pw-melatonin",
+      "text": "Circadin",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 68578854, SA 23441",
+      "source_active_ingredient": "MÉLATONINE",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68578854/extrait"
+    },
+    {
+      "substance_id": "pw-melatonin",
+      "text": "Slenyto",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 64061763, SA 23441",
+      "source_active_ingredient": "MÉLATONINE",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64061763/extrait"
+    },
+    {
+      "substance_id": "pw-methylphenidate",
+      "text": "Delmosart",
+      "kind": "brand",
+      "market": "GB",
+      "source": "nhsbsa-pca",
+      "locator": "Presentations, BNF 0404000M0BJAAAM",
+      "source_active_ingredient": "Methylphenidate hydrochloride",
+      "product_reference": "https://www.accord-healthcare-products.co.uk/products/m/methylphenidate-tablets"
+    },
+    {
+      "substance_id": "pw-methylphenidate",
+      "text": "Medikinet",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 63000533, SA 05407",
+      "source_active_ingredient": "CHLORHYDRATE DE MÉTHYLPHÉNIDATE",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63000533/extrait"
+    },
+    {
+      "substance_id": "pw-methylphenidate",
+      "text": "Medikinet XL",
+      "kind": "brand",
+      "market": "GB",
+      "source": "nhsbsa-pca",
+      "locator": "Presentations, BNF 0404000M0BGADAU",
+      "source_active_ingredient": "Methylphenidate hydrochloride",
+      "product_reference": "https://www.medicines.org.uk/emc/product/313/smpc"
+    },
+    {
+      "substance_id": "pw-methylphenidate",
+      "text": "Quasym L.P.",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 64588580, SA 05407",
+      "source_active_ingredient": "CHLORHYDRATE DE MÉTHYLPHÉNIDATE",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64588580/extrait"
+    },
+    {
+      "substance_id": "pw-methylphenidate",
+      "text": "Ritaline",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 60059081, SA 05407",
+      "source_active_ingredient": "CHLORHYDRATE DE MÉTHYLPHÉNIDATE",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60059081/extrait"
+    },
+    {
+      "substance_id": "pw-methylphenidate",
+      "text": "Ritaline L.P.",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 61810983, SA 05407",
+      "source_active_ingredient": "CHLORHYDRATE DE MÉTHYLPHÉNIDATE",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61810983/extrait"
+    },
+    {
+      "substance_id": "pw-methylphenidate",
+      "text": "Xaggitin XL",
+      "kind": "brand",
+      "market": "GB",
+      "source": "nhsbsa-pca",
+      "locator": "Presentations, BNF 0404000M0BKAAAM",
+      "source_active_ingredient": "Methylphenidate hydrochloride",
+      "product_reference": "https://www.medicines.org.uk/emc/product/2704/smpc"
+    },
+    {
+      "substance_id": "pw-methylphenidate",
+      "text": "Xenidate XL",
+      "kind": "brand",
+      "market": "GB",
+      "source": "nhsbsa-pca",
+      "locator": "Presentations, BNF 0404000M0BIADAR",
+      "source_active_ingredient": "Methylphenidate hydrochloride",
+      "product_reference": "https://www.medicines.org.uk/emc/product/8185/smpc"
+    },
+    {
+      "substance_id": "pw-mirtazapine",
+      "text": "Norset",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 65124914, SA 45485",
+      "source_active_ingredient": "MIRTAZAPINE",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65124914/extrait"
+    },
+    {
+      "substance_id": "pw-pregabalin",
+      "text": "Lyrica CR",
+      "kind": "brand",
+      "market": "US",
+      "source": "openfda-ndc",
+      "locator": "Product NDC 58151-245",
+      "source_active_ingredient": "PREGABALIN",
+      "product_reference": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd"
+    },
+    {
+      "substance_id": "pw-progesterone",
+      "text": "Progestan",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 63393104, SA 02229",
+      "source_active_ingredient": "PROGESTÉRONE",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63393104/extrait"
+    },
+    {
+      "substance_id": "pw-progesterone",
+      "text": "Utrogestan",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 61673424, SA 02229",
+      "source_active_ingredient": "PROGESTÉRONE",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61673424/extrait"
+    },
+    {
+      "substance_id": "pw-tramadol",
+      "text": "Contramal",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 68655884, SA 86571",
+      "source_active_ingredient": "CHLORHYDRATE DE TRAMADOL",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68655884/extrait"
+    },
+    {
+      "substance_id": "pw-tramadol",
+      "text": "Contramal LP",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 68951381, SA 86571",
+      "source_active_ingredient": "CHLORHYDRATE DE TRAMADOL",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68951381/extrait"
+    },
+    {
+      "substance_id": "pw-tramadol",
+      "text": "Topalgic",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 63435884, SA 86571",
+      "source_active_ingredient": "CHLORHYDRATE DE TRAMADOL",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63435884/extrait"
+    },
+    {
+      "substance_id": "pw-tramadol",
+      "text": "Topalgic LP",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 68303979, SA 86571",
+      "source_active_ingredient": "CHLORHYDRATE DE TRAMADOL",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68303979/extrait"
+    },
+    {
+      "substance_id": "pw-tramadol",
+      "text": "Tramulief SR",
+      "kind": "brand",
+      "market": "GB",
+      "source": "nhsbsa-pca",
+      "locator": "Presentations, BNF 040702040BKAAAC",
+      "source_active_ingredient": "Tramadol hydrochloride",
+      "product_reference": "https://www.medicines.org.uk/emc/product/4291/smpc"
+    },
+    {
+      "substance_id": "pw-zolpidem",
+      "text": "Ambien CR",
+      "kind": "brand",
+      "market": "US",
+      "source": "openfda-ndc",
+      "locator": "Product NDC 0713-5501",
+      "source_active_ingredient": "zolpidem tartrate",
+      "product_reference": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d934da3-bd77-4470-e063-6294a90a64f5"
+    },
+    {
+      "substance_id": "pw-zolpidem",
+      "text": "Stilnox",
+      "kind": "brand",
+      "market": "FR",
+      "source": "bdpm",
+      "locator": "CIS 63179285, SA 25975",
+      "source_active_ingredient": "TARTRATE DE ZOLPIDEM",
+      "product_reference": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63179285/extrait"
+    }
+  ]
+}
