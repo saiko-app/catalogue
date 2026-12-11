@@ -1886,11 +1886,11 @@
       "substance_id": "ref-inunxtsaacvkjs-oaqylsrusa-n"
     },
     {
-      "class_id": "entactogens",
+      "class_id": "psychedelics",
       "display_name": "Dimemebfe",
       "evidence": {
-        "locator": "#/dimemebfe/categories/2",
-        "original_class": "empathogen",
+        "locator": "#/dimemebfe/categories/1",
+        "original_class": "psychedelic",
         "provider": "tripsit",
         "source_id": "dimemebfe",
         "url": "https://drugs.tripsit.me/dimemebfe",
@@ -1904,8 +1904,8 @@
       },
       "other_labels": [
         {
-          "locator": "#/dimemebfe/categories/1",
-          "original_class": "psychedelic",
+          "locator": "#/dimemebfe/categories/2",
+          "original_class": "empathogen",
           "provider": "tripsit",
           "source_id": "dimemebfe",
           "url": "https://drugs.tripsit.me/dimemebfe",
@@ -1913,7 +1913,7 @@
         }
       ],
       "review": "reviewed",
-      "rule": "source-precedence",
+      "rule": "reviewed-correction",
       "source_categories": [
         "research-chemical",
         "psychedelic",
@@ -2680,33 +2680,6 @@
       "substance_id": "ref-mpmdmuroziyiim-uhfffaoysa-n"
     },
     {
-      "class_id": "psychedelics",
-      "display_name": "Mexamine",
-      "evidence": {
-        "locator": "#/mexamine/categories/0",
-        "original_class": "psychedelic",
-        "provider": "tripsit",
-        "source_id": "mexamine",
-        "url": "https://drugs.tripsit.me/mexamine",
-        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
-      },
-      "identity": {
-        "kind": "confirmed-reference-identity",
-        "locator": "#/88/records/0",
-        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
-        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
-      },
-      "other_labels": [],
-      "review": "reviewed",
-      "rule": "single-source-class",
-      "source_categories": [
-        "psychedelic",
-        "tentative"
-      ],
-      "source_id": "mexamine",
-      "substance_id": "ref-jtejppkmybdemy-uhfffaoysa-n"
-    },
-    {
       "class_id": "depressants",
       "display_name": "Mexazolam",
       "evidence": {
@@ -3044,11 +3017,11 @@
       "substance_id": "ref-kxubavlijftasz-uhfffaoysa-n"
     },
     {
-      "class_id": "psychedelics",
+      "class_id": "stimulants",
       "display_name": "Pentylone",
       "evidence": {
-        "locator": "#/pentylone/categories/1",
-        "original_class": "psychedelic",
+        "locator": "#/pentylone/categories/0",
+        "original_class": "stimulant",
         "provider": "tripsit",
         "source_id": "pentylone",
         "url": "https://drugs.tripsit.me/pentylone",
@@ -3062,8 +3035,8 @@
       },
       "other_labels": [
         {
-          "locator": "#/pentylone/categories/0",
-          "original_class": "stimulant",
+          "locator": "#/pentylone/categories/1",
+          "original_class": "psychedelic",
           "provider": "tripsit",
           "source_id": "pentylone",
           "url": "https://drugs.tripsit.me/pentylone",
@@ -3071,7 +3044,7 @@
         }
       ],
       "review": "reviewed",
-      "rule": "source-precedence",
+      "rule": "reviewed-correction",
       "source_categories": [
         "stimulant",
         "psychedelic",
@@ -3191,43 +3164,6 @@
       ],
       "source_id": "phentermine",
       "substance_id": "pw-phentermine"
-    },
-    {
-      "class_id": "depressants",
-      "display_name": "Picamilon",
-      "evidence": {
-        "locator": "#/picamilon/categories/1",
-        "original_class": "depressant",
-        "provider": "tripsit",
-        "source_id": "picamilon",
-        "url": "https://drugs.tripsit.me/picamilon",
-        "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
-      },
-      "identity": {
-        "kind": "confirmed-reference-identity",
-        "locator": "#/136/records/0",
-        "path": "Catalogue/inputs/confirmed-2026-10-29/identity-map.json",
-        "sha256": "acdf2201b262c540d998800ad485233264b08c150cf06ec4d5cda81f8f99d145"
-      },
-      "other_labels": [
-        {
-          "locator": "#/picamilon/categories/0",
-          "original_class": "nootropic",
-          "provider": "tripsit",
-          "source_id": "picamilon",
-          "url": "https://drugs.tripsit.me/picamilon",
-          "version": "83670cb6bc8863615fcb9be081c87f061b42dea4"
-        }
-      ],
-      "review": "reviewed",
-      "rule": "source-precedence",
-      "source_categories": [
-        "nootropic",
-        "depressant",
-        "habit-forming"
-      ],
-      "source_id": "picamilon",
-      "substance_id": "ref-najvraraunyndx-uhfffaoysa-n"
     },
     {
       "class_id": "depressants",
@@ -3525,8 +3461,8 @@
       "substance_id": "ref-kyijlddxqwbngx-uhfffaoysa-n"
     }
   ],
-  "base_sha256": "3b79db66020035338ac025190a8f248db5c6a0d71a3eaa8b0c5dbb27e1cec97c",
-  "base_version": "2026-12-05.catalogue-classes.2",
+  "base_sha256": "6605be658d77e0b56dadaa5d5d4e0eb1dc41437e3c4d016a728aa96f0cd7a76a",
+  "base_version": "2026-12-10.catalogue-classes.5",
   "cannabinoid_revision": {
     "previous_supplement_sha256": "599677794b45ee5b952efebffac2833b755e7a51c56c5dc108ed1f9ca7bf4c37",
     "remaining_by_reason": {
@@ -3551,11 +3487,57 @@
     }
   },
   "catalogue_version": "2026-12-05.prescription-identities.1",
+  "corrections": [
+    {
+      "checked": [
+        "https://drugs.tripsit.me/dimemebfe",
+        "https://en.wikipedia.org/w/index.php?title=Dimemebfe&oldid=1341436222"
+      ],
+      "class_id": "psychedelics",
+      "display_name": "Dimemebfe",
+      "previous_class_id": "entactogens",
+      "reason": "TripSit compares it to psilocybin mushrooms, with some added empathogenic effects.",
+      "substance_id": "ref-wbpqjtboqcctfx-uhfffaoysa-n"
+    },
+    {
+      "checked": [
+        "https://drugs.tripsit.me/mexamine",
+        "https://en.wikipedia.org/w/index.php?title=5-Methoxytryptamine&oldid=1381572257"
+      ],
+      "class_id": null,
+      "display_name": "Mexamine",
+      "previous_class_id": "psychedelics",
+      "reason": "TripSit has no reports of recreational use. It is reported inactive by mouth in people.",
+      "substance_id": "ref-jtejppkmybdemy-uhfffaoysa-n"
+    },
+    {
+      "checked": [
+        "https://drugs.tripsit.me/pentylone",
+        "https://pubmed.ncbi.nlm.nih.gov/30345459/"
+      ],
+      "class_id": "stimulants",
+      "display_name": "Pentylone",
+      "previous_class_id": "psychedelics",
+      "reason": "TripSit describes a stimulant cathinone. A 2019 pharmacology study also calls pentylone a stimulant.",
+      "substance_id": "ref-dfmlulieuuxxsa-uhfffaoysa-n"
+    },
+    {
+      "checked": [
+        "https://drugs.tripsit.me/picamilon",
+        "https://en.wikipedia.org/w/index.php?title=Picamilon&oldid=1389769762"
+      ],
+      "class_id": null,
+      "display_name": "Picamilon",
+      "previous_class_id": "depressants",
+      "reason": "A GABA prodrug that TripSit tags as both nootropic and depressant, and describes as a nootropic.",
+      "substance_id": "ref-najvraraunyndx-uhfffaoysa-n"
+    }
+  ],
   "coverage": {
-    "classified": 412,
+    "classified": 409,
     "inventory_sha256": "b65be815fc2ca7872d54177dc590ad00b2ac8e7c5657630748d6d798b864dbb6",
     "total": 515,
-    "unclassified": 103
+    "unclassified": 106
   },
   "format": "saiko.catalogue.classes.tripsit.v1",
   "label_map": {
@@ -3680,5 +3662,5 @@
     "snapshot_sha256": "0ba8d7254220f8bf4e24722012b2404460b4756131a0314f223fef62d6505114",
     "url": "https://raw.githubusercontent.com/TripSit/drugs/83670cb6bc8863615fcb9be081c87f061b42dea4/drugs.json"
   },
-  "version": "2026-12-05.catalogue-classes-tripsit.2"
+  "version": "2026-12-10.catalogue-classes-tripsit.5"
 }

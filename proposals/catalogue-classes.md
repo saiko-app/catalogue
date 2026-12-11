@@ -2,9 +2,21 @@
 
 The Classes view needs a browse class for each catalogue substance where the evidence supports one. The coordinator approved the [eight pilot assignments](catalogue-classes-pilot-2026-12-05.json) using their exact IDs and class field locators in the immutable [catalogue-1 release](https://github.com/saiko-app/catalogue/releases/tag/catalogue-1). [Review decision](https://github.com/saiko-app/catalogue/pull/9#issuecomment-7441683025)
 
-## Newer assignments
+## Current coverage
 
-The class files here are the review as of 5 December 2026. On 10 December the Saiko app's copy corrected 25 assignments and gave Cocaine and Salvinorin A a class. Do not copy these files over the app's, because that would undo both changes. Bring the app's reviewed assignments here first.
+The [base file](catalogue-classes-reviewed-2026-12-05.json) covers **296 classified and 219 unclassified** IDs. With the [TripSit file](catalogue-classes-tripsit-2026-12-05.json), coverage is **409 classified and 106 unclassified** across 515 IDs. Both are exact copies of the files the Saiko app uses, at the `version` each one states. Their `corrections` list every class changed on review, with the reason and sources.
+
+| Why the ID remains unclassified | IDs |
+| --- | ---: |
+| No eligible exact class source | 83 |
+| Class removed on review | 10 |
+| No category in the approved class vocabulary | 5 |
+| Inactive TripSit record | 4 |
+| Existing identity hold | 2 |
+| Existing class applicability hold | 2 |
+| Total | 106 |
+
+See the [gap list](catalogue-classes-remaining-gaps.md) for familiar entries among them.
 
 ## Class keys and precedence
 
@@ -24,7 +36,7 @@ The catalogue class notes credit [PsychonautWiki contributors](https://psychonau
 
 ## Reviewed first-pass coverage
 
-The [versioned lookup source](catalogue-classes-reviewed-2026-12-05.json) covers the 511 composed catalogue IDs and the four approved prescription identities, for 515 total. The nine independent Opus 5.5 reviews checked all 507 rows outside the coordinator's pilot. The receipt digest for each review and the digest of the exact reviewed batch are in the data file.
+The first pass covered the 511 composed catalogue IDs and the four approved prescription identities, for 515 total. The nine independent Opus 5.5 reviews checked all 507 rows outside the coordinator's pilot. The receipt digest for each review and the digest of the exact reviewed batch are in the [base file](catalogue-classes-reviewed-2026-12-05.json).
 
 | Batch | Classified | Unclassified |
 | --- | ---: | ---: |
@@ -40,7 +52,7 @@ The [versioned lookup source](catalogue-classes-reviewed-2026-12-05.json) covers
 | 9 | 23 | 34 |
 | Total | 287 | 228 |
 
-MDMA uses entactogens and retains its stimulant label as evidence. The two added medicine assignments use exact roles for [sertraline](https://www.ebi.ac.uk/chebi/CHEBI:9123) and [amitriptyline](https://www.ebi.ac.uk/chebi/CHEBI:2666). Levothyroxine and paracetamol remain unclassified in this snapshot. The fallback covers missing eligible evidence and all four existing identity holds. The eugeroics key is defined with zero selected assignments after precedence.
+MDMA uses entactogens and retains its stimulant label as evidence. The two added medicine assignments use exact roles for [sertraline](https://www.ebi.ac.uk/chebi/CHEBI:9123) and [amitriptyline](https://www.ebi.ac.uk/chebi/CHEBI:2666). In that pass, levothyroxine and paracetamol stayed unclassified, as did all four held identities. The eugeroics key is defined with zero selected assignments after precedence.
 
 ## App input
 
@@ -52,7 +64,7 @@ Validate that each assignment uses a currently present substance ID and a define
 
 The [original reviewed TripSit pass](https://github.com/saiko-app/catalogue/blob/f6909c49f672c2bb08f4b5c3004e2e01a693c554/proposals/catalogue-classes-tripsit-2026-12-05.json)
 checked 116 assignments in three independent Opus 5.5 reviews. The
-[current TripSit file](catalogue-classes-tripsit-2026-12-05.json) retains 115
+[current TripSit file](catalogue-classes-tripsit-2026-12-05.json) retains 113
 assignments and carries the Cannabis category tags as secondary evidence.
 Dextromethorphan was already in Dissociatives. Sertraline and amitriptyline were
 already in Medicines with exact ChEBI role citations.
@@ -84,20 +96,6 @@ their assignments. HHC has no ID in the staged composition. The generic
 Cannabinoid and Synthetic cannabinoid pages have no substance assignment.
 The identity and applicability holds remain in effect.
 
-The updated base covers **297 classified and 218 unclassified**. With the
-TripSit file, the combined coverage is **412 classified and 103 unclassified**.
-
-| Why the ID remains unclassified | IDs |
-| --- | ---: |
-| No eligible exact class source | 87 |
-| No category in the approved class vocabulary | 6 |
-| Inactive TripSit record | 4 |
-| Existing identity hold | 4 |
-| Existing class applicability hold | 2 |
-| Total | 103 |
-
-See [30 remaining entries and their reasons](catalogue-classes-remaining-gaps.md).
-
 Data by **[TripSit](https://combo.tripsit.me/)** under its
 [non-commercial terms](../LICENSES/LicenseRef-TripSit-NonCommercial.md).
 This information is only a quick overview and reference. Do your own research
@@ -106,4 +104,4 @@ browsing. Keep this data separately removable and carry the credit, backlink
 and notice wherever TripSit evidence is shown. Apply the supplement's class
 assignments only where the matching base lookup has no assignment. Secondary
 evidence carries original source tags and supplies no class key. Omitting the
-TripSit data leaves 297 classified and 218 unclassified.
+TripSit data leaves 296 classified and 219 unclassified.
