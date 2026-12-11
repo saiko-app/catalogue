@@ -2,6 +2,10 @@
 
 The Classes view needs a browse class for each catalogue substance where the evidence supports one. The coordinator approved the [eight pilot assignments](catalogue-classes-pilot-2026-12-05.json) using their exact IDs and class field locators in the immutable [catalogue-1 release](https://github.com/saiko-app/catalogue/releases/tag/catalogue-1). [Review decision](https://github.com/saiko-app/catalogue/pull/9#issuecomment-7441683025)
 
+## Newer assignments
+
+The class files here are the review as of 5 December 2026. On 10 December the Saiko app's copy corrected 25 assignments and gave Cocaine and Salvinorin A a class. Do not copy these files over the app's, because that would undo both changes. Bring the app's reviewed assignments here first.
+
 ## Class keys and precedence
 
 The class keys are `stimulants`, `depressants`, `psychedelics`, `entactogens`, `dissociatives`, `opioids`, `cannabinoids`, `nootropics`, `deliriants`, `hallucinogens`, `eugeroics`, `oneirogens` and `medicines`. **Not classified** is the fallback.
@@ -12,7 +16,7 @@ When several eligible source labels map to these groups, choose the first applic
 
 1. List the distinct substance IDs in the target catalogue and its active supplements. Keep the catalogue version with the review set so the coverage count is reproducible.
 2. Select at most one class for an ID. Check the original source field, exact substance identity, revision or frozen response hash, and reuse terms. Record the original label and the proposed browse group. Keep chemical structure, pharmacological use and psychoactive categories distinct during review. A source may describe more than one of these.
-3. If the identity is held, the class is absent, or the evidence cannot support a mapped class, leave the ID unclassified. Review salts, mixtures and broad material entries on their own evidence. Search aliases, product names and name similarity supply no class mapping.
+3. If the class is absent, or the evidence cannot support a mapped class, leave the ID unclassified. An identity hold withholds a record's own names and class labels, so neither can supply its class. A reviewed source that names the exact substance still can. With no such source, a held ID stays unclassified. Review salts, mixtures and broad material entries on their own evidence. Search aliases, product names and name similarity supply no class mapping.
 4. Review the selected rows before activation. A draft row has `review: unreviewed`. After independent review, only reviewed assignments enter the app catalogue. Report the classified and unclassified counts before each batch is accepted.
 5. Continue in small, auditable batches. Existing attributed class notes are leads. Review the underlying field and any linked identity hold before using one. A source restriction or later withdrawal removes the assignment and restores the fallback.
 

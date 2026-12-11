@@ -1,10 +1,10 @@
 # Thirty recognizable entries still under Not classified
 
-This selection is based on familiarity and catalogue coverage. It uses no journal records.
+This selection is based on familiarity and catalogue coverage. It uses no journal records. It lists the gaps as of 5 December 2026. The rows for Cocaine and Salvinorin A are newer, and others may have changed since.
 
 | Entry | Why it remains unclassified |
 | --- | --- |
-| Cocaine | Existing identity hold. The disputed Coca association still blocks classification. |
+| Cocaine | Now **Stimulants** in the app, from [ChEBI](https://www.ebi.ac.uk/chebi/CHEBI:27958), which names the exact compound. The Coca association withholds only this record's own names and labels. |
 | Paracetamol | Approved ingredient identity only. The pass had no eligible class citation. |
 | Levothyroxine | Approved ingredient identity only. The pass had no eligible class citation. |
 | Lithium (medication) | The existing medication interaction identity has no eligible drug-category mapping. |
@@ -15,7 +15,7 @@ This selection is based on familiarity and catalogue coverage. It uses no journa
 | Buspirone | No eligible class field attached to this medicine ID. |
 | Trihexyphenidyl | No eligible class field attached to this medicine ID. |
 | Alimemazine | No eligible class field attached to this medicine ID. |
-| Salvinorin A | Existing identity hold. The plant and isolated compound are distinct records. |
+| Salvinorin A | Now **Hallucinogens** in the app, from [Roth et al. 2002](https://pubmed.ncbi.nlm.nih.gov/12192085/), which names the exact compound. The plant stays a separate record with no class. |
 | Morning glory | No eligible record for the exact material entry. |
 | Blue Lotus | No eligible record for the exact material entry. |
 | Datura (botany) | Botany entry. The pass had no eligible class field for this plant record. |
