@@ -1,0 +1,128 @@
+{
+  "status": "unreviewed",
+  "scope": "Candidate ingredient identity and exact same-ingredient search names.",
+  "backlog_issue": "https://github.com/saiko-app/catalogue/issues/3",
+  "baseline": {
+    "release": "catalogue-1",
+    "version": "2026-11-27.psychonautwiki.pregabalin.3",
+    "sqlite_sha256": "f97283fbc95f7ef2a6914c9e378cef136f486d5e9e60ffc70fcf8056ac3a4c92"
+  },
+  "sources": {
+    "chebi": {
+      "publisher": "ChEBI, EMBL-EBI and contributors",
+      "version": "CHEBI:18332 modified 2021-02-18T12:56:38Z, live API snapshot",
+      "retrieved": "2026-12-05",
+      "url": "https://www.ebi.ac.uk/chebi/CHEBI:18332",
+      "license": "CC BY 4.0 for ChEBI data, subject to third-party rights",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_record": "https://www.ebi.ac.uk/chebi/about#licensing",
+      "terms_url": "https://www.ebi.ac.uk/about/terms-of-use/",
+      "adaptation": "Selected factual names and identifiers. Capitalized the generic name for display and used the ASCII name fields.",
+      "files": [
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/18332/",
+          "sha256": "bdc15da6c2412f687946dffb36e56baaf2b89faaed6bd8261614924a9c0699a7"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=levothyroxine&size=100",
+          "sha256": "01809fcfcf21b3a689a58aedcb0f72eefcea12a384298914e096ee6dcc45327f"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=L-thyroxine&size=100",
+          "sha256": "4b165b665169fae42af223fa480aabafe35019c691c79e713cb1428efa7006c0"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=LT4&size=100",
+          "sha256": "e0a8a1c9412267ac8859ae4aed984a016d7f99204f75ef91448d4e4822046e09"
+        }
+      ]
+    },
+    "pubchem": {
+      "publisher": "NIH NLM NCBI PubChem and contributing sources",
+      "version": "CID 5819, live PUG REST snapshots",
+      "retrieved": "2026-12-05",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5819",
+      "license": "NCBI molecular data policy, with contributor rights retained. Only factual identifiers and matching evidence used.",
+      "license_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "files": [
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/levothyroxine/cids/JSON?name_type=complete",
+          "sha256": "84108ff7625317bbc05280a128eaaf4acd03fa45f10482526bb1a3e3b70f3d89"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/L-thyroxine/cids/JSON?name_type=complete",
+          "sha256": "84108ff7625317bbc05280a128eaaf4acd03fa45f10482526bb1a3e3b70f3d89"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/LT4/cids/JSON?name_type=complete",
+          "sha256": "84108ff7625317bbc05280a128eaaf4acd03fa45f10482526bb1a3e3b70f3d89"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5819/property/InChIKey/JSON",
+          "sha256": "fe4450820f863edcbdfeee3c11f25719fc1210e329cc854e587a164efad36d28"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5819/synonyms/JSON",
+          "sha256": "4e98f1866b92ff953e5db66f4d93f286ca3c34378a116c1aec11120b84887c17"
+        }
+      ]
+    },
+    "fda-srs": {
+      "publisher": "U.S. Food and Drug Administration, Substance Registration System",
+      "version": "UNII Q51BO43MG4, live registry record",
+      "retrieved": "2026-12-05",
+      "url": "https://precision.fda.gov/uniisearch/srs/unii/Q51BO43MG4",
+      "reuse_scope": "Matching evidence only. Factual preferred name and structure identifier checked in the substance registry.",
+      "files": [
+        {
+          "url": "https://precision.fda.gov/uniisearch/srs/unii/Q51BO43MG4",
+          "sha256": "593feffa20d75662524611c6337ad48d444a23ad753523695ca7e83759e08bbb"
+        }
+      ]
+    }
+  },
+  "substance": {
+    "id": "ref-xuiikfgfijcvmt-lbprgkrzsa-n",
+    "name": "Levothyroxine",
+    "source": "chebi",
+    "locator": "CHEBI:18332, names.SYNONYM entry with ascii_name levothyroxine, source ChemIDplus, status C",
+    "identity_evidence": {
+      "full_inchikey": "XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+      "records": [
+        {
+          "source": "chebi",
+          "record_id": "CHEBI:18332",
+          "locator": "chebi_accession and default_structure.standard_inchi_key"
+        },
+        {
+          "source": "pubchem",
+          "record_id": "CID 5819",
+          "locator": "complete name lookup, Synonym and PropertyTable.Properties[0].InChIKey"
+        },
+        {
+          "source": "fda-srs",
+          "record_id": "UNII Q51BO43MG4",
+          "locator": "Preferred Substance Name and InChIKey"
+        }
+      ]
+    }
+  },
+  "aliases": [
+    {
+      "substance_id": "ref-xuiikfgfijcvmt-lbprgkrzsa-n",
+      "text": "L-thyroxine",
+      "kind": "common",
+      "source": "chebi",
+      "locator": "CHEBI:18332, ascii_name",
+      "corroboration": "pubchem CID 5819, complete-name lookup and exact synonym"
+    },
+    {
+      "substance_id": "ref-xuiikfgfijcvmt-lbprgkrzsa-n",
+      "text": "LT4",
+      "kind": "common",
+      "source": "chebi",
+      "locator": "CHEBI:18332, names.SYNONYM entry with ascii_name LT4, source ChEBI, status C",
+      "corroboration": "pubchem CID 5819, complete-name lookup and exact synonym"
+    }
+  ]
+}
