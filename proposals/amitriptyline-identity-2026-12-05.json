@@ -1,0 +1,94 @@
+{
+  "status": "unreviewed",
+  "scope": "Candidate ingredient identity and exact same-ingredient search names.",
+  "backlog_issue": "https://github.com/saiko-app/catalogue/issues/3",
+  "baseline": {
+    "release": "catalogue-1",
+    "version": "2026-11-27.psychonautwiki.pregabalin.3",
+    "sqlite_sha256": "f97283fbc95f7ef2a6914c9e378cef136f486d5e9e60ffc70fcf8056ac3a4c92"
+  },
+  "sources": {
+    "chebi": {
+      "publisher": "ChEBI, EMBL-EBI and contributors",
+      "version": "CHEBI:2666 modified 2022-10-12T16:30:54Z, live API snapshot",
+      "retrieved": "2026-12-05",
+      "url": "https://www.ebi.ac.uk/chebi/CHEBI:2666",
+      "license": "CC BY 4.0 for ChEBI data, subject to third-party rights",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_record": "https://www.ebi.ac.uk/chebi/about#licensing",
+      "terms_url": "https://www.ebi.ac.uk/about/terms-of-use/",
+      "adaptation": "Selected factual identity fields and names. Used the ASCII name fields and capitalized the first letter where needed.",
+      "files": [
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/2666/",
+          "sha256": "dfaa31e4195c0417fbafa25b3d4b2f4122b3c0c6ac50d7e6508c2835481fc701"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=amitriptyline&size=100",
+          "sha256": "8c2345f0fd3d82abe70cea9e2e7ae24597c095af6aedb92c0a4c1b0c4f1a1478"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=amitriptylin&size=100",
+          "sha256": "ca9b217d89fb49e1d1fd10f8a836b9451727572edb6c81eef0e2629694b60d73"
+        }
+      ]
+    },
+    "pubchem": {
+      "publisher": "NIH NLM NCBI PubChem and contributing sources",
+      "version": "CID 2160, live PUG REST snapshots",
+      "retrieved": "2026-12-05",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2160",
+      "license": "NCBI molecular data policy, with contributor rights retained. Only factual identifiers and matching evidence used.",
+      "license_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "files": [
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/amitriptyline/cids/JSON?name_type=complete",
+          "sha256": "6ab4a88cae0ee62ea97d9af700f16f3d1bd8186e4b67b0c9cf42a782e1a75cd6"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/amitriptylin/cids/JSON?name_type=complete",
+          "sha256": "6ab4a88cae0ee62ea97d9af700f16f3d1bd8186e4b67b0c9cf42a782e1a75cd6"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2160/property/InChIKey/JSON",
+          "sha256": "690c39491e953e0b6706cd32a96c0f7d7f2b558383887ee490c815777ce0b9ef"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2160/synonyms/JSON",
+          "sha256": "899261cc5e794250d34391a9add14bc86d9668d94d0e05fbd64e4de584d7c986"
+        }
+      ]
+    }
+  },
+  "substance": {
+    "id": "ref-krmdcwkbezimab-uhfffaoysa-n",
+    "name": "Amitriptyline",
+    "source": "chebi",
+    "locator": "CHEBI:2666, ascii_name",
+    "identity_evidence": {
+      "full_inchikey": "KRMDCWKBEZIMAB-UHFFFAOYSA-N",
+      "records": [
+        {
+          "source": "chebi",
+          "record_id": "CHEBI:2666",
+          "locator": "chebi_accession and default_structure.standard_inchi_key"
+        },
+        {
+          "source": "pubchem",
+          "record_id": "CID 2160",
+          "locator": "complete name lookups, Synonym and PropertyTable.Properties[0].InChIKey"
+        }
+      ]
+    }
+  },
+  "aliases": [
+    {
+      "substance_id": "ref-krmdcwkbezimab-uhfffaoysa-n",
+      "text": "Amitriptylin",
+      "kind": "common",
+      "source": "chebi",
+      "locator": "CHEBI:2666, names.SYNONYM entry with ascii_name Amitriptylin, source ChemIDplus, status C",
+      "corroboration": "pubchem CID 2160, complete-name lookup and exact synonym"
+    }
+  ]
+}
