@@ -1,0 +1,110 @@
+{
+  "status": "unreviewed",
+  "scope": "Candidate ingredient identity and exact same-ingredient search names.",
+  "backlog_issue": "https://github.com/saiko-app/catalogue/issues/3",
+  "baseline": {
+    "release": "catalogue-1",
+    "version": "2026-11-27.psychonautwiki.pregabalin.3",
+    "sqlite_sha256": "f97283fbc95f7ef2a6914c9e378cef136f486d5e9e60ffc70fcf8056ac3a4c92"
+  },
+  "sources": {
+    "chebi": {
+      "publisher": "ChEBI, EMBL-EBI and contributors",
+      "version": "CHEBI:9123 modified 2017-02-22T20:32:53Z, live API snapshot",
+      "retrieved": "2026-12-05",
+      "url": "https://www.ebi.ac.uk/chebi/CHEBI:9123",
+      "license": "CC BY 4.0 for ChEBI data, subject to third-party rights",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_record": "https://www.ebi.ac.uk/chebi/about#licensing",
+      "terms_url": "https://www.ebi.ac.uk/about/terms-of-use/",
+      "adaptation": "Selected factual identity fields and names. Used the ASCII name fields and capitalized the first letter where needed.",
+      "files": [
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/9123/",
+          "sha256": "5b08c57f2c483b1ef1c1b6fb505eef370b8cbc07548ba13af11595e668ba1dc1"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=sertraline&size=100",
+          "sha256": "dde9b79649f0475d564fb9e63cb60bdc3d09365b919408d8abe767c7d2a4babb"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=sertralina&size=100",
+          "sha256": "d42ada16815b861910591160a2e81bcadf8bf7b1b3be69aa833f6431ea4894d9"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?term=sertralinum&size=100",
+          "sha256": "d42ada16815b861910591160a2e81bcadf8bf7b1b3be69aa833f6431ea4894d9"
+        }
+      ]
+    },
+    "pubchem": {
+      "publisher": "NIH NLM NCBI PubChem and contributing sources",
+      "version": "CID 68617, live PUG REST snapshots",
+      "retrieved": "2026-12-05",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/68617",
+      "license": "NCBI molecular data policy, with contributor rights retained. Only factual identifiers and matching evidence used.",
+      "license_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "files": [
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sertraline/cids/JSON?name_type=complete",
+          "sha256": "cdf9b56d23a1fadf69d8c90103ce90c93a20084fae6cb12a0c8325b2ca3c8fd3"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sertralina/cids/JSON?name_type=complete",
+          "sha256": "cdf9b56d23a1fadf69d8c90103ce90c93a20084fae6cb12a0c8325b2ca3c8fd3"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sertralinum/cids/JSON?name_type=complete",
+          "sha256": "cdf9b56d23a1fadf69d8c90103ce90c93a20084fae6cb12a0c8325b2ca3c8fd3"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/68617/property/InChIKey/JSON",
+          "sha256": "a741b47674ccc4ec877f0fffd6d5d1495ee2ee6b84e68a7b2eea87ab4aa332f6"
+        },
+        {
+          "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/68617/synonyms/JSON",
+          "sha256": "94c8cd18b19f04dc034d4602edf066a64189bdb8e2bcb4d6fb6cf55f298c7f7a"
+        }
+      ]
+    }
+  },
+  "substance": {
+    "id": "ref-vgkdlmbjgbxtgi-sjcjkpomsa-n",
+    "name": "Sertraline",
+    "source": "chebi",
+    "locator": "CHEBI:9123, ascii_name",
+    "identity_evidence": {
+      "full_inchikey": "VGKDLMBJGBXTGI-SJCJKPOMSA-N",
+      "records": [
+        {
+          "source": "chebi",
+          "record_id": "CHEBI:9123",
+          "locator": "chebi_accession and default_structure.standard_inchi_key"
+        },
+        {
+          "source": "pubchem",
+          "record_id": "CID 68617",
+          "locator": "complete name lookups, Synonym and PropertyTable.Properties[0].InChIKey"
+        }
+      ]
+    }
+  },
+  "aliases": [
+    {
+      "substance_id": "ref-vgkdlmbjgbxtgi-sjcjkpomsa-n",
+      "text": "Sertralina",
+      "kind": "common",
+      "source": "chebi",
+      "locator": "CHEBI:9123, names.INN entry with ascii_name sertralina, source ChemIDplus, status C",
+      "corroboration": "pubchem CID 68617, complete-name lookup and exact synonym"
+    },
+    {
+      "substance_id": "ref-vgkdlmbjgbxtgi-sjcjkpomsa-n",
+      "text": "Sertralinum",
+      "kind": "common",
+      "source": "chebi",
+      "locator": "CHEBI:9123, names.INN entry with ascii_name sertralinum, source ChemIDplus, status C",
+      "corroboration": "pubchem CID 68617, complete-name lookup and exact synonym"
+    }
+  ]
+}
