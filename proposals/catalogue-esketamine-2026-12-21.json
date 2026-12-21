@@ -1,0 +1,68 @@
+{
+  "status": "proposed",
+  "substance": {
+    "id": "ref-yqezlkzalyswhr-zdusscgksa-n",
+    "name": "Esketamine",
+    "isomer": "S",
+    "inchiKey": "YQEZLKZALYSWHR-ZDUSSCGKSA-N",
+    "identifiers": {"chebi": "CHEBI:60799", "pubchem": 182137},
+    "aliases": [
+      {"text": "(S)-ketamine", "kind": "systematic", "source": "chebi-60799"},
+      {"text": "S-ketamine", "kind": "common", "source": "chebi-60799"}
+    ],
+    "sources": ["chebi-60799", "pubchem-esketamine"]
+  },
+  "productEvidence": [
+    {
+      "brand": "Spravato",
+      "substanceId": "ref-yqezlkzalyswhr-zdusscgksa-n",
+      "route": "intranasal",
+      "material": "aqueous nasal spray",
+      "saltForm": "hydrochloride",
+      "isomer": "S",
+      "saltInchiKey": "VCMGMSHEPQENPE-ZOWNYOTGSA-N",
+      "saltPubchemCid": 44632368,
+      "sources": ["fda-spravato-211243s016", "pubchem-esketamine"]
+    }
+  ],
+  "claims": [],
+  "notModeled": [
+    {"family": "dose", "route": null, "reason": "A product label identifies a specific formulation. A general dose reference has no approved source."},
+    {"family": "duration", "route": null, "reason": "A route- and form-specific felt-effect curve has no approved source."}
+  ],
+  "sources": [
+    {
+      "id": "chebi-60799",
+      "registryId": "chebi",
+      "publisher": "ChEBI, EMBL-EBI and contributors",
+      "version": "Record modified 2017-02-22",
+      "retrievedDate": "2026-12-21",
+      "url": "https://www.ebi.ac.uk/chebi/backend/api/public/compound/60799/",
+      "sha256": "e2bfef48d15232b01b55be679d9e8af2fb50dc3e5e5bea3dee79675c5222ffe1",
+      "licence": "CC-BY-4.0",
+      "locator": "CHEBI:60799, curated names and default structure"
+    },
+    {
+      "id": "pubchem-esketamine",
+      "registryId": "pubchem",
+      "publisher": "PubChem, National Library of Medicine",
+      "version": "PUG REST property snapshot 2026-12-21",
+      "retrievedDate": "2026-12-21",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/182137,44632368/property/InChIKey/JSON",
+      "sha256": "2068dabc4bb37d8947e62eb4d95a285da6472c41c6f2b099d17396e3c5bccb5b",
+      "licence": "PubChem-computed factual structure identifiers only",
+      "locator": "CIDs 182137 and 44632368, computed InChIKey"
+    },
+    {
+      "id": "fda-spravato-211243s016",
+      "registryId": "dailymed-facts",
+      "publisher": "Janssen Pharmaceuticals, Inc., via FDA Drugs@FDA",
+      "version": "January 2025, Reference ID 5514350",
+      "retrievedDate": "2026-12-21",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf",
+      "sha256": "2f262256dbe87714e5bf58fd4d6b8ce64421e3b0dc472171833fd0caae737dca",
+      "licence": "Factual projection only",
+      "locator": "Section 11, Description"
+    }
+  ]
+}
