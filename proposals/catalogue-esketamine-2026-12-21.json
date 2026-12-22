@@ -22,7 +22,7 @@
       "isomer": "S",
       "saltInchiKey": "VCMGMSHEPQENPE-ZOWNYOTGSA-N",
       "saltPubchemCid": 44632368,
-      "sources": ["fda-spravato-211243s016", "pubchem-esketamine"]
+      "sources": ["fda-spravato-211243s019", "pubchem-esketamine"]
     }
   ],
   "claims": [],
@@ -54,15 +54,16 @@
       "locator": "CIDs 182137 and 44632368, computed InChIKey"
     },
     {
-      "id": "fda-spravato-211243s016",
+      "id": "fda-spravato-211243s019",
       "registryId": "dailymed-facts",
       "publisher": "Janssen Pharmaceuticals, Inc., via FDA Drugs@FDA",
-      "version": "January 2025, Reference ID 5514350",
-      "retrievedDate": "2026-12-21",
-      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf",
-      "sha256": "2f262256dbe87714e5bf58fd4d6b8ce64421e3b0dc472171833fd0caae737dca",
+      "version": "April 2025, Reference ID 5580441",
+      "retrievedDate": "2026-12-22",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s019lbl.pdf",
+      "sha256": "f296799f2cbd9ee5355404d3a0b79cfeb0b05fab795af514512c008814ec4574",
       "licence": "Factual projection only",
-      "locator": "Section 11, Description"
+      "locator": "Section 11, Description",
+      "registryNote": "This uses the FDA Drugs@FDA copy of the manufacturer’s label under the factual-label scope of dailymed-facts. The labeler retains rights to its prose and media."
     }
   ]
 }
