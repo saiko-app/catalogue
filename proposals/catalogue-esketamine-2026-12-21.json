@@ -27,8 +27,8 @@
   ],
   "claims": [],
   "notModeled": [
-    {"family": "dose", "route": null, "reason": "A product label identifies a specific formulation. A general dose reference has no approved source."},
-    {"family": "duration", "route": null, "reason": "A route- and form-specific felt-effect curve has no approved source."}
+    {"family": "dose", "route": null, "reason": "Saiko has no reviewed dose information for esketamine yet, so it shows no reference ranges."},
+    {"family": "duration", "route": null, "reason": "Saiko has no reviewed duration information for esketamine yet, so it shows no curve."}
   ],
   "sources": [
     {
@@ -57,7 +57,7 @@
       "id": "fda-spravato-211243s019",
       "registryId": "dailymed-facts",
       "publisher": "Janssen Pharmaceuticals, Inc., via FDA Drugs@FDA",
-      "version": "April 2025, Reference ID 5580441",
+      "version": "April 2025, Reference ID 5580441 (latest full prescribing information as of 22 December 2026). The September 2026 supplement S-026 revised only the Medication Guide.",
       "retrievedDate": "2026-12-22",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s019lbl.pdf",
       "sha256": "f296799f2cbd9ee5355404d3a0b79cfeb0b05fab795af514512c008814ec4574",
