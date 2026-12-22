@@ -8,7 +8,8 @@
     "identifiers": {"chebi": "CHEBI:60799", "pubchem": 182137},
     "aliases": [
       {"text": "(S)-ketamine", "kind": "systematic", "source": "chebi-60799"},
-      {"text": "S-ketamine", "kind": "common", "source": "chebi-60799"}
+      {"text": "S-ketamine", "kind": "common", "source": "chebi-60799"},
+      {"text": "Spravato", "kind": "search-brand", "source": "fda-spravato-211243s019"}
     ],
     "sources": ["chebi-60799", "pubchem-esketamine"]
   },
@@ -22,13 +23,81 @@
       "isomer": "S",
       "saltInchiKey": "VCMGMSHEPQENPE-ZOWNYOTGSA-N",
       "saltPubchemCid": 44632368,
-      "sources": ["fda-spravato-211243s016", "pubchem-esketamine"]
+      "sources": ["fda-spravato-211243s019", "pubchem-esketamine"]
     }
   ],
+  "interactionProjection": {
+    "sourceSubstanceId": "pw-ketamine",
+    "targetSubstanceId": "ref-yqezlkzalyswhr-zdusscgksa-n",
+    "identityEvidence": "fda-spravato-211243s019",
+    "sourceRevision": "83670cb6bc8863615fcb9be081c87f061b42dea4",
+    "sourceSHA256": "4b55165b9625ffdfb3406bba05341f298c0e1145ca6add55ee11f75e6e2e40ae",
+    "sourceLocators": [
+      "/combos.json/2c-t-x/ketamine",
+      "/combos.json/2c-x/ketamine",
+      "/combos.json/5-meo-xxt/ketamine",
+      "/combos.json/alcohol/ketamine",
+      "/combos.json/amphetamines/ketamine",
+      "/combos.json/amt/ketamine",
+      "/combos.json/benzodiazepines/ketamine",
+      "/combos.json/caffeine/ketamine",
+      "/combos.json/cannabis/ketamine",
+      "/combos.json/cocaine/ketamine",
+      "/combos.json/dextromethorphan/ketamine",
+      "/combos.json/diphenhydramine/ketamine",
+      "/combos.json/dmt/ketamine",
+      "/combos.json/dox/ketamine",
+      "/combos.json/ghb~1gbl/ketamine",
+      "/combos.json/ketamine/2c-t-x",
+      "/combos.json/ketamine/2c-x",
+      "/combos.json/ketamine/5-meo-xxt",
+      "/combos.json/ketamine/alcohol",
+      "/combos.json/ketamine/amphetamines",
+      "/combos.json/ketamine/amt",
+      "/combos.json/ketamine/benzodiazepines",
+      "/combos.json/ketamine/caffeine",
+      "/combos.json/ketamine/cannabis",
+      "/combos.json/ketamine/cocaine",
+      "/combos.json/ketamine/dextromethorphan",
+      "/combos.json/ketamine/diphenhydramine",
+      "/combos.json/ketamine/dmt",
+      "/combos.json/ketamine/dox",
+      "/combos.json/ketamine/ghb~1gbl",
+      "/combos.json/ketamine/lithium",
+      "/combos.json/ketamine/lsd",
+      "/combos.json/ketamine/maois",
+      "/combos.json/ketamine/mdma",
+      "/combos.json/ketamine/mescaline",
+      "/combos.json/ketamine/mushrooms",
+      "/combos.json/ketamine/mxe",
+      "/combos.json/ketamine/nbomes",
+      "/combos.json/ketamine/nitrous",
+      "/combos.json/ketamine/opioids",
+      "/combos.json/ketamine/pcp",
+      "/combos.json/ketamine/pregabalin",
+      "/combos.json/ketamine/ssris",
+      "/combos.json/ketamine/tramadol",
+      "/combos.json/lithium/ketamine",
+      "/combos.json/lsd/ketamine",
+      "/combos.json/maois/ketamine",
+      "/combos.json/mdma/ketamine",
+      "/combos.json/mescaline/ketamine",
+      "/combos.json/mushrooms/ketamine",
+      "/combos.json/mxe/ketamine",
+      "/combos.json/nbomes/ketamine",
+      "/combos.json/nitrous/ketamine",
+      "/combos.json/opioids/ketamine",
+      "/combos.json/pcp/ketamine",
+      "/combos.json/pregabalin/ketamine",
+      "/combos.json/ssris/ketamine",
+      "/combos.json/tramadol/ketamine"
+    ],
+    "attribution": "Saiko shows this rating from ketamine because esketamine is its S-enantiomer."
+  },
   "claims": [],
   "notModeled": [
-    {"family": "dose", "route": null, "reason": "A product label identifies a specific formulation. A general dose reference has no approved source."},
-    {"family": "duration", "route": null, "reason": "A route- and form-specific felt-effect curve has no approved source."}
+    {"family": "dose", "route": null, "reason": "Saiko has no reviewed dose information for esketamine yet, so it shows no reference ranges."},
+    {"family": "duration", "route": null, "reason": "Saiko has no reviewed duration information for esketamine yet, so it shows no curve."}
   ],
   "sources": [
     {
@@ -54,15 +123,16 @@
       "locator": "CIDs 182137 and 44632368, computed InChIKey"
     },
     {
-      "id": "fda-spravato-211243s016",
+      "id": "fda-spravato-211243s019",
       "registryId": "dailymed-facts",
       "publisher": "Janssen Pharmaceuticals, Inc., via FDA Drugs@FDA",
-      "version": "January 2025, Reference ID 5514350",
-      "retrievedDate": "2026-12-21",
-      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf",
-      "sha256": "2f262256dbe87714e5bf58fd4d6b8ce64421e3b0dc472171833fd0caae737dca",
+      "version": "April 2025, Reference ID 5580441 (latest full prescribing information as of 22 December 2026). The September 2026 supplement S-026 revised only the Medication Guide.",
+      "retrievedDate": "2026-12-22",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s019lbl.pdf",
+      "sha256": "f296799f2cbd9ee5355404d3a0b79cfeb0b05fab795af514512c008814ec4574",
       "licence": "Factual projection only",
-      "locator": "Section 11, Description"
+      "locator": "Section 11, Description",
+      "registryNote": "This uses the FDA Drugs@FDA copy of the manufacturer’s label under the factual-label scope of dailymed-facts. The labeler retains rights to its prose and media."
     }
   ]
 }
